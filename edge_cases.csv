@@ -1,1 +1,10 @@
 case_id,clip_id,frame_start,frame_end,description,annotator_a,annotator_b,category,evidence,cr_id,resolution
+EC-01,c01,0,19,"Đèn thật, bộ đếm sáng sát cụm đèn và phản quang trên mặt đường",,,B,frames/c01/day20_c01_001.jpg,,"Rà JPG 001, 011 và 020. Chỉ lấy thân đầu tín hiệu và giữ màu khi ánh lóa thay đổi. Đề xuất 1."
+EC-02,c02,10,19,Xe buýt che hết vạch bên phải ở nhiều frame. Đoạn sơn lộ ra khi xe đi xa mép ảnh,,,B,frames/c02/day20_c02_011.jpg,,"Rà JPG 011, 016 và 020. Chỉ nối ID nếu vị trí và hướng của vạch khớp. Đề xuất 2."
+EC-03,c03,5,14,Vạch sang đường bị xe máy và mép dưới ảnh che dần,,,B,frames/c03/day20_c03_006.jpg,,Bao cụm sọc còn nhận diện được. Xem JPG 013–015 để chốt thời điểm mất vạch và giữ riêng lớp lane. Đề xuất 3.
+EC-04,c04,3,13,Bóng cây cắt qua mặt đường hẹp và mép cây có rác,,,C,frames/c04/day20_c04_004.jpg,,"Giữ phần mặt đường thấy rõ trong bóng. Dừng polygon tại mép nền đường, trước bụi cây."
+EC-05,c05,0,19,"Gương, tay lái, đồng hồ và chữ chèn nằm trên vùng ảnh đường",,,D,frames/c05/day20_c05_001.jpg,,Các chi tiết của xe quay và lớp chữ ngoài vùng gán. Mép đường khó xác định khi thiếu sáng.
+EC-06,c06,10,19,Đèn đỏ và các ô đếm ngược nằm trên cùng giàn tín hiệu,,,B,frames/c06/day20_c06_011.jpg,,"Đối chiếu ba đầu đèn ở JPG 011, 016 và 020. Giữ riêng ID từng đầu đèn. Đề xuất 1."
+EC-07,c08,10,17,Vạch gạch chéo ở vùng tách nhánh và biển tròn dần tràn mép ảnh,,,B,frames/c08/day20_c08_011.jpg,,Tách biên vùng xe chạy theo hai nhánh. Theo dõi biển tròn tới frame cuối còn nhận diện.
+EC-08,c09,0,19,Dòng GPS và giờ quay chèn sát phần dưới ảnh,,,D,frames/c09/day20_c09_001.jpg,,Giữ ngoài polygon và cắt khỏi mọi hình minh họa. Slide dùng các clip khác.
+EC-09,c10,10,16,Hai biển giao thông chung cột và bảng quảng cáo phía sau,,,C,frames/c10/day20_c10_011.jpg,,Tách box biển cấm và biển cảnh báo. Đặt Outside khi cả mặt biển đã rời khỏi khung.

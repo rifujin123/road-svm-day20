@@ -7,23 +7,23 @@
 Thư mục `frames/` hiện có đủ `c01`–`c10`, mỗi clip **20 JPG kích thước 1280 × 720**, đánh số `001`–`020` theo mẫu `day20_cXX_NNN.jpg`. Kiểm tra từng clip không thấy file trùng byte. Các mô tả cảnh dưới đây dựa trên frame `001`, `007`, `014` và `020` của từng clip.
 
 - **Clip chung `c01`** là giao lộ đêm, có đèn tín hiệu, đèn pha và phản quang trên mặt đường. Dùng để so cách đặt box quanh đèn và ghi thuộc tính màu khi nhìn rõ. Xem kỹ `001`, `014`, `020`.
-- **Clip chung `c02`** là đường đô thị có xe buýt và ô tô che vạch làn. Dùng để kiểm cách giữ ID và nối lại vạch khi phần bị che hiện ra. So kỹ `014` với `020`.
-- **Ba annotator làm `c01` và `c02` độc lập**, đúng hai dòng `overlap=yes` trong [`sources.csv`](sources.csv). Tổng cộng có 6 task CVAT cho hai clip chung. Mỗi clip còn lại giao một người. Dùng ID thư mục hiện có.
-- **Nguồn đã kiểm cho 10 clip.** Các link YouTube trong [`sources.csv`](sources.csv) đã được đối chiếu với ID video, tiêu đề, tên kênh, metadata giấy phép **CC BY** và thời lượng video gốc. Data lead dùng bảng này để bàn giao bộ hiện có. Nếu thay clip, ghi nguồn, giấy phép hoặc sự đồng ý và mốc cắt vào CSV rồi mới tải frame mới lên CVAT.
+- **Clip chung `c03`** là giao lộ ban ngày có vạch sơn mờ và xe máy đi qua vùng vạch. Dùng để so cách bám vạch khi bị che và phân biệt vạch qua đường với vạch dừng. Xem kỹ `001`, `007`, `014`.
+- **Ba annotator làm cả `c01` và `c03` độc lập**, tổng cộng 6 task CVAT cho phần clip chung. Tám clip còn lại mỗi clip giao một người. Giữ nguyên ID thư mục hiện có.
+- **Trước khi tải frame vào CVAT**, Data lead xác nhận clip có dòng nguồn hợp lệ trong `sources.csv`. Repo hiện chỉ có mẫu CSV. `truonggiangbg00-ctrl` bàn giao nguồn, giấy phép hoặc đồng ý sử dụng và mốc cắt của những clip đã tìm. Trong lúc xác minh nguồn, mỗi người có thể tạo project riêng và nạp bộ nhãn chung.
 
 ## 2. Phân công và trọng tâm gán nhãn từng clip
 
 | Thành viên | Vai và trách nhiệm chính ở vòng 1 | Clip chung | Clip riêng | Nhiệm vụ vòng 2 |
 |---|---|---|---|---|
-| **`quangts2531`** | **Trưởng nhóm kiêm Guideline owner.** Chốt phân công và bộ 5 lớp, giữ guideline v0/v1, điều phối phân tích ca khó và gửi form. | Điều phối, giữ các bản độc lập | `c10` | Chuyển sang hỗ trợ sửa track và đóng gói bằng chứng. Tổng hợp quyết định, slide và gói nộp. |
-| **`rifujin123`** | **Annotator 1 kiêm Data lead.** Bàn giao bảng nguồn, frame và contact sheet. Kiểm cấu hình của 5 project. | `c01`, `c02` | `c03`, `c04` | Làm Reviewer vòng 2. Chốt hai bản team-gold sau khi lưu riêng kết quả v1 và điều phối QC. |
-| **`lamtrunghieu03`** | **Annotator 2 phụ trách pre-label.** Chạy model thử trên `c06`, ghi số track giữ/sửa/xóa/bỏ sót và lỗi model. | `c01`, `c02` | `c05`, `c06` | Kiểm lỗi theo thời gian trên mẫu QC, tập trung vào ID, flicker và hình học bị giật. |
-| **`nguyenminhduc221202-ops`** | **Annotator 3 phụ trách đồng thuận.** Gom export độc lập từ `c01`, `c02`, tính đồng thuận v0 và chọn ba điểm cần xử lý. | `c01`, `c02` | `c07`, `c08` | Kiểm chéo clip riêng, rà nguồn và quyền riêng tư. Đo lại v1 trên cùng cặp annotator và cùng clip. |
+| **`quangts2531`** | **Trưởng nhóm kiêm Guideline owner.** Chốt phân công, chọn 4–5 lớp với nhóm, giữ guideline v0/v1, điều phối phân tích ca khó và gửi form. | Điều phối, giữ các bản độc lập | `c10` | Chuyển sang hỗ trợ sửa track và đóng gói bằng chứng. Tổng hợp quyết định, slide và gói nộp. |
+| **`rifujin123`** | **Annotator 1 kiêm Data lead.** Hoàn thiện nguồn, kiểm frame, tạo contact sheet và kiểm cấu hình của 5 project. | `c01`, `c03` | `c02`, `c04` | Làm Reviewer vòng 2. Chốt hai bản team-gold sau khi lưu riêng kết quả v1 và điều phối QC. |
+| **`lamtrunghieu03`** | **Annotator 2 phụ trách pre-label.** Chạy model thử trên `c06`, ghi số track giữ/sửa/xóa/bỏ sót và lỗi model. | `c01`, `c03` | `c05`, `c06` | Kiểm lỗi theo thời gian trên mẫu QC, tập trung vào ID, flicker và hình học bị giật. |
+| **`nguyenminhduc221202-ops`** | **Annotator 3 phụ trách đồng thuận.** Gom export độc lập từ `c01`, `c03`, tính đồng thuận v0 và chọn ba điểm cần xử lý. | `c01`, `c03` | `c07`, `c08` | Kiểm chéo clip riêng, rà nguồn và quyền riêng tư. Đo lại v1 trên cùng cặp annotator và cùng clip. |
 | **`truonggiangbg00-ctrl` (Derr)** | **Reviewer.** Kiểm chéo clip riêng, ghi mã lỗi và chuẩn bị danh sách mẫu QA. | Xem sau khi khóa bản độc lập | `c09` | Tiếp quản guideline/changelog và đối chiếu các track cần sửa với đề xuất đã được duyệt. |
 
 | Clip riêng | Cảnh đã xem | Việc cần chú ý khi gán |
 |---|---|---|
-| `c03` · `rifujin123` | Giao lộ ban ngày, vạch sơn mờ và xe máy đi qua vùng vạch. | Kiểm polygon `crosswalk` ở `001`, `007`, `014`. Phân biệt vạch qua đường, vạch làn và vạch dừng khi quan sát được. |
+| `c02` · `rifujin123` | Đường đô thị, xe buýt che phía phải và dần ra khỏi cảnh. | Kiểm ID vạch làn lúc phần bị che xuất hiện lại. So `014` với `020`. |
 | `c04` · `rifujin123` | Đường hẹp ban ngày, nhiều cây, không thấy vạch trong mẫu. | Ưu tiên ranh vùng xe chạy được nếu nhóm chọn lớp này. Dùng mép mặt đường khi thấy rõ, tránh suy đoán mép qua bụi cây. |
 | `c05` · `lamtrunghieu03` | Hẻm ban đêm, có gương/tay lái và chữ chèn góc dưới. | So với `c04` để kiểm cách vẽ vùng xe chạy khi thiếu sáng. Loại phần xe quay, gương và chữ chèn khỏi vùng gán. |
 | `c06` · `lamtrunghieu03` | Đường nhiều làn dẫn tới giao lộ, vạch rõ và có đèn ở xa. | Dùng làm clip thử pre-label. Xem `007`, `014`, `020` để kiểm model có giữ đúng vạch khi phối cảnh thay đổi và có bỏ sót đèn nhỏ hay không. |
@@ -32,23 +32,23 @@ Thư mục `frames/` hiện có đủ `c01`–`c10`, mỗi clip **20 JPG kích t
 | `c09` · `truonggiangbg00-ctrl` | Cao tốc đêm, có biển chỉ hướng, mũi tên mặt đường và dòng tọa độ ở dưới. | Kiểm đèn lóa và biển nhỏ theo guideline. Nếu mũi tên nằm ngoài 4–5 lớp đã chọn thì để ngoài phạm vi. Che tọa độ trước khi đưa frame vào slide hoặc form. |
 | `c10` · `quangts2531` | Đường đô thị có dải phân cách, biển bên phải hiện rõ ở khoảng `014`. | Kiểm box và thuộc tính nhóm biển khi đủ rõ. Dùng clip làm ví dụ để thống nhất mép vùng xe chạy và cách xử lý bảng hiệu ngoài phạm vi. |
 
-Các mục trong bảng là trọng tâm kiểm tra. Cả nhóm gán theo [`guideline_v0.md`](guideline_v0.md) và nạp cùng [`cvat_labels.json`](cvat_labels.json) vào 5 project. Hai file thống nhất 5 lớp `lane`, `drivable`, `traffic_light`, `traffic_sign` và `crosswalk`.
+Các mục trong bảng là trọng tâm kiểm tra. Cả nhóm dùng [guideline v0 chung](guideline.md) với 5 lớp đề xuất `lane`, `drivable`, `traffic_light`, `traffic_sign` và `crosswalk`.
 
-Nếu lúc **10:05** chỉ có 8–9 clip hợp lệ, ưu tiên giữ `c01`, `c02` và ghi số clip thực tế vào memo. Nếu phải thay clip chung, trưởng nhóm chọn clip đã xác minh và cập nhật bảng phân công cùng cột `overlap` trước khi tạo task. Dưới 8 clip thì dùng gói dự phòng của coach.
+Nếu lúc **10:05** chỉ có 8–9 clip hợp lệ, ưu tiên giữ `c01`, `c03` khi cả hai có nguồn hợp lệ và ghi số clip thực tế vào memo. Nếu một clip chung thiếu nguồn, trưởng nhóm chọn clip thay thế đã xác minh trước khi tạo task. Dưới 8 clip thì dùng gói dự phòng của coach.
 
 ## 3. Tạo task và gán nhãn trên CVAT
 
 ### A. Mỗi người tạo project CVAT riêng và nạp bộ nhãn chung
 
-1. `quangts2531` xác nhận bộ nhãn chung trước khi gán. [`cvat_labels.json`](cvat_labels.json) là file để nạp vào CVAT, còn [`guideline_v0.md`](guideline_v0.md) hướng dẫn cách gán các nhãn và thuộc tính tương ứng. Nếu Road v2.0 yêu cầu mã khác, cập nhật cả hai file trước khi cả 5 người nạp cùng bản.
+1. `quangts2531` đối chiếu [`cvat_labels.json`](cvat_labels.json) với Road v2.0 và chốt một bản chung. File có sẵn kiểu hình và thuộc tính cho 5 lớp. Giá trị chọn sẵn là đề xuất v0. Nếu lớp dùng mã khác, sửa một lần trong file chung để cả 5 người nạp cùng bản.
 2. Mỗi người đăng nhập **CVAT của lớp**, chọn workspace hoặc organization được lớp chỉ định, vào **Projects → + → Create New Project** và đặt tên theo bảng. Trong **Labels → Raw**, dán toàn bộ JSON, từ dấu `[` đến dấu `]`. Bấm **Done → Submit & Open**. [Tài liệu tạo project](https://docs.cvat.ai/docs/workspace/projects/) · [Tài liệu Raw labels](https://docs.cvat.ai/docs/workspace/tasks-page/#editing-labels-in-raw-format)
 3. Kiểm đủ 5 nhãn và đúng shape. Kiểm `traffic_light.color` có **Mutable** để màu có thể đổi theo frame. Gửi Data lead link project để đối chiếu cấu hình. Dùng JSON cho project mới. Với project đã có nhãn và annotation, trao đổi với Data lead trước khi thay JSON vì mất ID nhãn có thể làm mất annotation. [Lưu ý về ID trong Raw labels](https://docs.cvat.ai/docs/workspace/tasks-page/#editing-labels-in-raw-format)
 
 | Thành viên | Project CVAT tự tạo | Task cho clip chung | Task cho clip riêng |
 |---|---|---|---|
-| `rifujin123` | `day20_ann1` | `day20_c01_ann1`, `day20_c02_ann1` | `day20_c03_ann1`, `day20_c04_ann1` |
-| `lamtrunghieu03` | `day20_ann2` | `day20_c01_ann2`, `day20_c02_ann2` | `day20_c05_ann2`, `day20_c06_ann2` |
-| `nguyenminhduc221202-ops` | `day20_ann3` | `day20_c01_ann3`, `day20_c02_ann3` | `day20_c07_ann3`, `day20_c08_ann3` |
+| `rifujin123` | `day20_ann1` | `day20_c01_ann1`, `day20_c03_ann1` | `day20_c02_ann1`, `day20_c04_ann1` |
+| `lamtrunghieu03` | `day20_ann2` | `day20_c01_ann2`, `day20_c03_ann2` | `day20_c05_ann2`, `day20_c06_ann2` |
+| `nguyenminhduc221202-ops` | `day20_ann3` | `day20_c01_ann3`, `day20_c03_ann3` | `day20_c07_ann3`, `day20_c08_ann3` |
 | `truonggiangbg00-ctrl` | `day20_reviewer` | — | `day20_c09_reviewer` |
 | `quangts2531` | `day20_lead` | — | `day20_c10_lead` |
 
@@ -71,20 +71,20 @@ ffmpeg -framerate 5 -start_number 1 -i 'frames/c01/day20_c01_%03d.jpg' -frames:v
 1. Mở job trong task của mình. Nhóm gán thử 3 frame và chốt các quy tắc chi tiết trong Task 1. Khi vào vòng 1, annotator làm hai clip chung trước và giữ bản làm độc lập đến Task 5. Với clip thử `c06`, lưu một export trước khi sửa pre-label để đối chiếu sau.
 2. Tại frame đầu tiên thấy đối tượng, chọn công cụ ở thanh bên, chọn đúng **Label** rồi chọn **Track**. Dùng **Rectangle** cho đèn và biển, **Polyline** cho vạch làn, và **Polygon** cho vùng xe chạy được hoặc vạch qua đường theo guideline đã chốt.
 3. Tua đến frame mà vị trí, hình dạng, mức che hoặc thuộc tính thay đổi. Chỉnh cùng track để tạo keyframe, rồi rà các frame nội suy ở giữa. Dùng trạng thái **Occluded** khi đối tượng bị che một phần và còn nhận diện được. Dùng **Outside** ở frame đầu tiên đối tượng ra khỏi ảnh hoặc biến mất hoàn toàn. Khi đối tượng xuất hiện lại và chắc chắn là cùng một vật, tiếp tục track cũ.
-4. Ở panel **Objects**, chỉnh thuộc tính đúng frame thay đổi. Với `c01`, đặt box quanh cụm đèn, giữ nguyên ID khi màu đổi thật và chỉ đổi `color` tại frame đổi. Với `c02`, rà vạch trước và sau khi xe buýt che để kiểm track không tự nối nhầm sang vạch khác. Bấm **Save** và rà đủ 20 frame trước khi bàn giao. [Tài liệu Track mode](https://docs.cvat.ai/docs/manual/basics/track-mode-basics/) · [Track mode cho polygon](https://docs.cvat.ai/docs/manual/advanced/annotation-with-polygons/track-mode-with-polygons/)
+4. Ở panel **Objects**, chỉnh thuộc tính đúng frame thay đổi. Với `c01`, đặt box quanh cụm đèn, giữ nguyên ID khi màu đổi thật và chỉ đổi `color` tại frame đổi. Với `c03`, rà vạch khi xe máy đi qua để kiểm hình không giật hoặc tự nối qua vùng bị che. Bấm **Save** và rà đủ 20 frame trước khi bàn giao. [Tài liệu Track mode](https://docs.cvat.ai/docs/manual/basics/track-mode-basics/) · [Track mode cho polygon](https://docs.cvat.ai/docs/manual/advanced/annotation-with-polygons/track-mode-with-polygons/)
 
 ### D. Xuất XML để đo đồng thuận và QA
 
 1. Từ trang task, chọn **Actions → Export task dataset → CVAT for video 1.1**. Xuất chỉ annotation, để **Save images** tắt nếu tùy chọn này hiện. Tải ZIP và lấy `annotations.xml` bên trong.
 2. Đổi tên XML theo tên task. Ví dụ vòng 1 lưu `cvat_export/v0/day20_c01_ann1.xml`, vòng 2 lưu `cvat_export/v1/day20_c01_ann1.xml`. Mở thử một XML có nhãn để kiểm có thẻ `<track>` trước khi xuất cả lô.
-3. Bàn giao cho `nguyenminhduc221202-ops` đúng **6 XML clip chung mỗi vòng**. Reviewer giữ hai bản chuẩn riêng là `day20_c01_team_gold.xml` và `day20_c02_team_gold.xml`. Đặt file thực hành trên Drive nhóm. [Tài liệu xuất dữ liệu](https://docs.cvat.ai/docs/dataset_management/export-datasets/) · [Cấu trúc XML CVAT 1.1](https://docs.cvat.ai/docs/dataset_management/formats/format-cvat/)
+3. Bàn giao cho `nguyenminhduc221202-ops` đúng **6 XML clip chung mỗi vòng**. Reviewer giữ hai bản chuẩn riêng là `day20_c01_team_gold.xml` và `day20_c03_team_gold.xml`. Đặt file thực hành trên Drive nhóm. [Tài liệu xuất dữ liệu](https://docs.cvat.ai/docs/dataset_management/export-datasets/) · [Cấu trúc XML CVAT 1.1](https://docs.cvat.ai/docs/dataset_management/formats/format-cvat/)
 
 ## 4. Đầu việc và tiêu chí bàn giao
 
 ### `quangts2531` — Điều phối, guideline và nộp bài
 
 - **Trước buổi:** Điền link CVAT, Drive, Sheet đồng thuận và Google Form vào một bản Drive của file này. Kiểm cả nhóm mở được. Chốt mã nhóm dùng trong tên file.
-- **10:20:** Chốt quy tắc v0 theo bộ 5 lớp đã khai báo trong JSON. Giữ `guideline_v0.md` khớp với kiểu hình và thuộc tính đang dùng trong CVAT. Ghi ít nhất 3 ca sau khi gán thử 3 frame.
+- **10:20:** Chốt `guideline_v0` một trang. Ghi lý do chọn 4–5 lớp, thuộc tính bắt buộc, quy tắc giữ ID, che khuất, mở/kết thúc track, đổi thuộc tính và vùng không gán. Ghi ít nhất 3 ca sau khi gán thử 3 frame.
 - **11:50:** Điều phối xử lý 3 điểm bất đồng từ báo cáo v0. Chốt log ít nhất **5 ca** và gửi ít nhất **3 form** có clip/frame, quy tắc cũ, quy tắc đề xuất và ảnh hưởng lên nhãn đã gán. Bàn giao cho Derr danh sách mã form và phản hồi của coach.
 - **12:10:** Chốt quyết định và lý do trong memo cùng Reviewer.
 - **12:20:** Chốt `present.pdf` gồm 5 slide. Dùng số liệu do Data lead, người phụ trách pre-label, người đo đồng thuận và Reviewer bàn giao.
@@ -93,20 +93,20 @@ ffmpeg -framerate 5 -start_number 1 -i 'frames/c01/day20_c01_%03d.jpg' -frames:v
 ### `rifujin123` — Dữ liệu, CVAT và team-gold
 
 - **Trước buổi:** Kiểm quyền tạo project/task CVAT. Kiểm nguồn và đối chiếu mốc cắt các frame hiện có với video gốc. Chỉ cần cắt lại clip bị thay hoặc sai quy cách.
-- **10:05:** Bàn giao `sources.csv`, `frames/`, `contact_sheet.jpg` và danh sách link 5 project. Kiểm đủ 14 task mọi người tự tạo, trong đó có 6 task của `c01`, `c02`.
-- **11:05:** Xuất bản v0 cho `c01`, `c02` (clip chung) và `c03`, `c04` (clip riêng). Gửi ID hai task chung và file XML cho người đo đồng thuận.
+- **10:05:** Bàn giao `sources.csv`, `frames/`, `contact_sheet.jpg` và danh sách link 5 project. Kiểm đủ 14 task mọi người tự tạo, trong đó có 6 task clip chung. Ghi `overlap=yes` cho hai dòng tương ứng trong CSV.
+- **11:05:** Xuất bản v0 cho `c01`, `c03` (clip chung) và `c02`, `c04` (clip riêng). Gửi ID hai task chung và file XML cho người đo đồng thuận.
 - **12:10:** Nhận guideline v1 từ Derr và báo cáo đồng thuận từ `nguyenminhduc221202-ops`. Chốt **hai file team-gold** và **mẫu ≥60 nhãn** từ clip riêng. Bàn giao `qc2_sheet.csv`, số lỗi và quyết định đề xuất cho trưởng nhóm.
 
 ### `lamtrunghieu03` — Pre-label và QC theo thời gian
 
 - **10:35:** Thử model trên `c06`. Cùng Data lead nhập và chuẩn bị bản trước/sau khi sửa trong CVAT. Kiểm 10 track đầu, ghi số và tỉ lệ giữ/sửa/xóa, số đối tượng bỏ sót, ID switch trước khi sửa và 3 ví dụ có clip/frame. Bàn giao `prelabel_report.md`.
 - Nếu model không chạy, thử model nhẹ hơn hoặc gán tay clip thử. Ghi cách làm thực tế vào báo cáo.
-- **11:05:** Xuất bản v0 cho `c01`, `c02`, `c05` và `c06`. Gửi 2 XML clip chung cho người đo đồng thuận.
+- **11:05:** Xuất bản v0 cho `c01`, `c03`, `c05` và `c06`. Gửi 2 XML clip chung cho người đo đồng thuận.
 - **12:10:** Đối chiếu video để xác nhận mã QCV-21 đến QCV-23 trên phần mẫu được giao. Ghi ca có mã lỗi, clip, frame và track vào bảng QC.
 
 ### `nguyenminhduc221202-ops` — Đồng thuận và kiểm nguồn
 
-- **11:05:** Xuất bản v0 cho `c01`, `c02`, `c07` và `c08`. Nhận đủ **6 XML v0** của 3 annotator cho 2 clip chung.
+- **11:05:** Xuất bản v0 cho `c01`, `c03`, `c07` và `c08`. Nhận đủ **6 XML v0** của 3 annotator cho 2 clip chung.
 - **11:20:** Bàn giao `iaa_report.md` phần v0 và điền Sheet lớp. Báo F1 theo lớp, độ lệch polyline, kappa, ID switch và flicker. Nếu tính tay, lấy **5 frame cách đều mỗi clip**, tổng 10 frame. Gửi trưởng nhóm 3 chỗ đồng thuận thấp nhất có clip/frame.
 - **12:10:** Đo lại v1 trên cùng cặp annotator, cùng clip và cùng cách lấy mẫu. Bàn giao bảng v0 → v1. Kiểm các mục QCD-25 đến QCD-27 trên `sources.csv`, `frames/` và ảnh minh họa định đưa ra khỏi Drive nhóm. Gửi kết quả cho Reviewer.
 

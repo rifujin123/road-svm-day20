@@ -1,1 +1,86 @@
 entry_type,clip_id,frame,track_id,label,reviewer,rule_code,severity,result,evidence,note
+label,c03,0,0,drivable,,QCV-24,,checked_draft,day20_c03_001.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,0,4,traffic_light,,QCV-22,,checked_draft,day20_c03_001.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,5,0,drivable,,QCV-24,,checked_draft,day20_c03_006.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,5,1,crosswalk,,QCV-24,,checked_draft,day20_c03_006.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,10,0,drivable,,QCV-24,,checked_draft,day20_c03_011.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,10,1,crosswalk,,QCV-24,pending,needs_review,day20_c03_011.jpg | draft/day20_c03_draft.xml,Rà sát mép xa bên phải của cụm crosswalk tại vùng xe máy che.
+label,c03,15,0,drivable,,QCV-24,,checked_draft,day20_c03_016.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,15,5,traffic_sign,,QCV-24,,checked_draft,day20_c03_016.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,0,0,drivable,,QCV-24,,checked_draft,day20_c04_001.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,3,0,drivable,,QCV-24,,checked_draft,day20_c04_004.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,5,0,drivable,,QCV-24,,checked_draft,day20_c04_006.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,8,0,drivable,,QCV-24,,checked_draft,day20_c04_009.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,10,0,drivable,,QCV-24,,checked_draft,day20_c04_011.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,13,0,drivable,,QCV-24,,checked_draft,day20_c04_014.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,15,0,drivable,,QCV-24,,checked_draft,day20_c04_016.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c04,19,0,drivable,,QCV-24,,checked_draft,day20_c04_020.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,0,0,drivable,,QCV-24,,checked_draft,day20_c05_001.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,0,1,lane,,QCV-24,,checked_draft,day20_c05_001.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,3,0,drivable,,QCV-24,,checked_draft,day20_c05_004.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,5,1,lane,,QCV-24,,checked_draft,day20_c05_006.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,10,0,drivable,,QCV-24,,checked_draft,day20_c05_011.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,13,0,drivable,,QCV-24,,checked_draft,day20_c05_014.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,15,0,drivable,,QCV-24,,checked_draft,day20_c05_016.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c05,19,0,drivable,,QCV-24,,checked_draft,day20_c05_020.jpg | draft/day20_c05_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,0,0,drivable,,QCV-24,,checked_draft,day20_c06_001.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,0,4,traffic_light,,QCV-22,,checked_draft,day20_c06_001.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,5,1,lane,,QCV-24,,checked_draft,day20_c06_006.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,5,5,traffic_light,,QCV-22,,checked_draft,day20_c06_006.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,10,3,traffic_light,,QCV-22,,checked_draft,day20_c06_011.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,10,7,traffic_sign,,QCV-24,,checked_draft,day20_c06_011.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c06,15,0,drivable,,QCV-24,pending,needs_review,day20_c06_016.jpg | draft/day20_c06_draft.xml,Rà lại ranh mặt đường cạnh vỉa hè phía phải và giá đỡ ở mép dưới.
+label,c06,15,4,traffic_light,,QCV-22,,checked_draft,day20_c06_016.jpg | draft/day20_c06_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,0,0,drivable,,QCV-24,,checked_draft,day20_c07_001.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,0,2,lane,,QCV-24,,checked_draft,day20_c07_001.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,5,0,drivable,,QCV-24,,checked_draft,day20_c07_006.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,5,2,lane,,QCV-24,pending,needs_review,day20_c07_006.jpg | draft/day20_c07_draft.xml,Kiểm lại độ dài nét nối qua khoảng trống giữa các vạch đứt.
+label,c07,10,1,lane,,QCV-24,,checked_draft,day20_c07_011.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,10,2,lane,,QCV-24,,checked_draft,day20_c07_011.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,15,2,lane,,QCV-24,,checked_draft,day20_c07_016.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c07,15,3,lane,,QCV-24,,checked_draft,day20_c07_016.jpg | draft/day20_c07_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,0,0,drivable,,QCV-24,,checked_draft,day20_c08_001.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,0,4,traffic_sign,,QCV-24,,checked_draft,day20_c08_001.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,5,1,drivable,,QCV-24,,checked_draft,day20_c08_006.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,5,4,traffic_sign,,QCV-24,,checked_draft,day20_c08_006.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,10,2,lane,,QCV-24,,checked_draft,day20_c08_011.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,10,6,traffic_sign,,QCV-24,,checked_draft,day20_c08_011.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c08,15,0,drivable,,QCV-24,pending,needs_review,day20_c08_016.jpg | draft/day20_c08_draft.xml,Rà biên vai đường bên phải sau đoạn nhập sát dải chắn.
+label,c08,15,5,traffic_sign,,QCV-24,,checked_draft,day20_c08_016.jpg | draft/day20_c08_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,0,0,traffic_sign,,QCV-24,,checked_draft,day20_c09_001.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,0,8,lane,,QCV-24,,checked_draft,day20_c09_001.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,5,2,traffic_sign,,QCV-24,,checked_draft,day20_c09_006.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,5,6,traffic_sign,,QCV-24,,checked_draft,day20_c09_006.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,10,3,traffic_sign,,QCV-24,,checked_draft,day20_c09_011.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,10,10,drivable,,QCV-24,,checked_draft,day20_c09_011.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,15,6,traffic_sign,,QCV-24,,checked_draft,day20_c09_016.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c09,15,10,drivable,,QCV-24,,checked_draft,day20_c09_016.jpg | v0/day20_c09_reviewer.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,0,0,drivable,,QCV-24,,checked_draft,day20_c10_001.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,0,1,traffic_sign,,QCV-24,,checked_draft,day20_c10_001.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,5,0,drivable,,QCV-24,,checked_draft,day20_c10_006.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,5,2,traffic_sign,,QCV-24,,checked_draft,day20_c10_006.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,10,0,drivable,,QCV-24,,checked_draft,day20_c10_011.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,10,1,traffic_sign,,QCV-24,,checked_draft,day20_c10_011.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,15,1,traffic_sign,,QCV-24,,checked_draft,day20_c10_016.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c10,15,2,traffic_sign,,QCV-24,,checked_draft,day20_c10_016.jpg | draft/day20_c10_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+dataset,c01,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Vietnam Silent Routes.
+dataset,c01,,,,,QCD-27,,pass,frames/c01/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c02,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Cao Duy Phong.
+dataset,c02,,,,,QCD-27,,pass,frames/c02/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c03,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Cao Duy Phong.
+dataset,c03,,,,,QCD-27,,pass,frames/c03/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c04,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Bin Go.
+dataset,c04,,,,,QCD-27,,pass,frames/c04/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c05,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Bé Mèo Ú Official.
+dataset,c05,,,,,QCD-27,,pass,frames/c05/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c06,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh On the Road Views.
+dataset,c06,,,,,QCD-27,,pass,frames/c06/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c07,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Vietnam Silent Routes.
+dataset,c07,,,,,QCD-27,,pass,frames/c07/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c08,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Bin Go.
+dataset,c08,,,,,QCD-27,,pass,frames/c08/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c09,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh JCB official.
+dataset,c09,,,,,QCD-27,,pass,frames/c09/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c10,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Vietnam Silent Routes.
+dataset,c10,,,,,QCD-27,,pass,frames/c10/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
+dataset,c01/c08,,,,,QCD-26,,pass,"present.pdf, trang 4","Hai ảnh dùng vùng cắt quanh đèn và biển. Không có mặt người, biển số hoặc GPS trong vùng cắt."
