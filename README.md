@@ -1,6 +1,29 @@
 # Day 20 · Xưởng nhãn video giao thông Việt Nam
 
-Repo làm bài theo mục 3–11 của `../Lab_Day_20.html`. Gói bài hoàn chỉnh nộp trên Drive của nhóm. Repo giữ code và mẫu để làm việc chung.
+Nhóm 4–5 người thu thập 10 video giao thông Việt Nam, cắt thành 10 clip × 20 frame, gán nhãn trên CVAT và kiểm định kết quả trước khi nộp trên Drive. Xem [lịch buổi, form đề xuất và quy tắc QC](docs/huong-dan-buoi-lab.md).
+
+## Phân công và chuẩn bị trước buổi
+
+| Vai | Việc phụ trách | Clip riêng nếu nhóm 4 người | Clip riêng nếu nhóm 5 người |
+|---|---|---:|---:|
+| Annotator 1 kiêm Data lead | Gom nguồn, giữ `sources.csv`, cắt frame, kiểm quy cách, tạo task CVAT và trả lời coach lúc 10:05. | 3 | 2 |
+| Annotator 2 | Chạy thử pre-label cùng nhóm, gán độc lập và ghi các track đã sửa. | 3 | 2 |
+| Annotator 3 | Gán độc lập và ghi các track đã sửa. | — | 2 |
+| Reviewer | Kiểm chéo clip riêng, chốt team-gold và điều phối QA mẫu. | 1 | 1 |
+| Guideline owner | Giữ guideline v0/v1, log ca khó, gửi form, quản lý tên file và gói nộp. | 1 | 1 |
+
+Hai clip chung được giao cho **từng annotator**, mỗi người một task CVAT riêng cho mỗi clip. Làm clip chung trước clip riêng và giữ kết quả độc lập đến Task 5. Khi chốt roster, ghi tên người phụ trách, ID clip riêng và vai vòng 2 vào [mẫu phân công](templates/phan_cong.md) rồi đặt bản đã điền trên Drive. Vòng 2 đổi vai giữa Annotator, Reviewer và Guideline owner.
+
+- [ ] Mỗi người chuẩn bị ít nhất **2 video hợp lệ hoặc 2 link Creative Commons**, kèm thông tin nguồn và giấy phép hoặc sự đồng ý. Data lead gom danh sách trước buổi.
+- [ ] Guideline owner lấy từ lớp các link **CVAT**, **Drive nhóm**, **Sheet đồng thuận**, **Google Form đề xuất**, cùng **Guideline Road v2.0** và **Phiếu QC 2**. Điền link vào bản phân công trên Drive và kiểm mọi thành viên mở được.
+- [ ] Data lead kiểm chạy được `python --version` và `ffmpeg -version`, rồi thử cắt một clip và mở một task CVAT ở chế độ Track. Nếu lấy video CC trên mạng bằng `yt-dlp`, kiểm lệnh `yt-dlp --version`.
+- [ ] Nhóm thống nhất mã nhóm dùng trong tên file, ví dụ `teamA`, và ai chuẩn bị model để thử trên một clip.
+
+### Chọn video
+
+- Dùng 10 video khác nhau, mỗi nguồn lấy một đoạn liên tục 4 giây. Chọn góc quay ngang, nhìn về phía trước từ camera gắn cố định, video gốc từ 720p và thấy rõ mặt đường ở nửa dưới hình. Loại video tua nhanh, quay dọc, rung mạnh, cảnh tai nạn hoặc có chữ/logo che quá 10% khung hình.
+- Nguồn hợp lệ gồm tự quay khi người quay không lái xe, dashcam của người quen có đồng ý dùng nội bộ, hoặc video có giấy phép CC BY hay tương đương. Loại video YouTube giấy phép chuẩn và video đăng lại không rõ nguồn. Chỉ tạo task CVAT khi đã có dòng nguồn hợp lệ.
+- Cần ít nhất 2 clip cho mỗi loại: giao lộ có đèn, đường có vạch rõ, hẻm hoặc vạch mờ/không vạch, và đoạn nhiều biển. Ưu tiên thêm một clip trời mưa hoặc ban đêm nếu phù hợp.
 
 ## Bắt đầu trên Windows
 
@@ -23,6 +46,12 @@ Chạy lệnh sao chép mẫu một lần trước khi điền. Đặt video g�
 - `start_time` dùng `hh:mm:ss`. Trong cột `scene`, dùng `giao_lo_co_den`, `vach_ro`, `hem_vach_mo` hoặc `nhieu_bien`. Mỗi loại cần ít nhất 2 clip.
 - Đánh dấu `overlap=yes` cho 2 clip chung. Chọn một giao lộ có đèn và một đoạn vạch mờ hoặc bị che nhiều.
 
+Ví dụ một dòng minh họa cho video tự quay:
+
+```csv
+c01,v01.mp4,tu_quay,TV-A,nhóm tự quay,2026-12-04,TP.HCM,00:01:23,giao_lo_co_den,ngày,yes,
+```
+
 ## Task 0 · Cắt và kiểm tra clip
 
 Đổi `teamA` thành tên nhóm, dùng chữ, số hoặc dấu gạch ngang. Có thể thêm `--clip c01` để chạy thử trên một clip.
@@ -35,7 +64,7 @@ python code/data.py sheet
 
 `extract` tạo 20 JPG/clip ở 5 fps, rộng 1280 px. `check` kiểm số clip, số frame, tên, kích thước, file trùng nội dung và các trường nguồn. Reviewer xác minh giấy phép, ca ảnh giống nhau về nội dung và quyền riêng tư bằng tay. Có thể truyền `--ffmpeg 'C:/duong-dan/ffmpeg.exe'` nếu FFmpeg nằm ngoài PATH.
 
-Coach kiểm dữ liệu lúc 10:05. Từ 8 clip hợp lệ có thể tiếp tục với 2 overlap clip và ghi số clip thực vào memo. Dưới 8 clip thì dùng gói dự phòng của coach. `check` toàn bộ vẫn báo chênh lệch so với mục tiêu 10 clip để nhóm ghi nhận.
+Coach kiểm dữ liệu lúc 10:05. Từ 8 clip hợp lệ có thể tiếp tục với 2 overlap clip và ghi số clip thực vào memo. Dưới 8 clip thì dùng gói dự phòng của coach. Dừng thu thập sau mốc này. `check` toàn bộ vẫn báo chênh lệch so với mục tiêu 10 clip để nhóm ghi nhận.
 
 ## Task 1–6 · Guideline, CVAT và QA
 
@@ -49,7 +78,7 @@ Coach kiểm dữ liệu lúc 10:05. Từ 8 clip hợp lệ có thể tiếp t�
 
 4. Xuất **CVAT for video 1.1** vào `cvat_export/`, ví dụ `teamA_c01_ann1.xml`. Giữ riêng kết quả của từng annotator ở v0 và v1, chẳng hạn bằng thư mục con `v0/` và `v1/`. So cùng một clip và cùng tập frame. Lưu một bản team-gold cho mỗi overlap clip.
 5. Ghi ≥5 ca và gửi ≥3 form qua Google Form của lớp. Dùng mã form đã duyệt trong `changelog.md`. Cập nhật v1, đổi vai và tính lại đồng thuận.
-6. Lấy mẫu ≥60 nhãn từ clip riêng. Ghi QC của video và kiểm toàn bộ nguồn, quyền riêng tư, quy cách frame. Chốt **Release / Hold / Rework** theo mục 7 của lab và điền `decision.md`.
+6. Lấy mẫu ≥60 nhãn từ clip riêng. Ghi QC của video và kiểm toàn bộ nguồn, quyền riêng tư, quy cách frame. Áp dụng [quy tắc Release / Hold / Rework](docs/huong-dan-buoi-lab.md#quyết-định-bàn-giao) và điền `decision.md`.
 
 ```powershell
 python code/cvat.py acceptance cvat_export/prelabel.xml cvat_export/reviewed.xml
