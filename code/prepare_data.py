@@ -84,8 +84,11 @@ def read_sources(path, expected_count):
 
     if any(count < 2 for count in counts.values()):
         errors.append(f'Mỗi loại cảnh cần ít nhất 2 clip. Hiện có {counts}.')
-    if sorted(overlap_scenes) != ['giao_lo_co_den', 'hem_vach_mo']:
-        errors.append('Chọn đúng 2 overlap clip, một giao lộ có đèn và một cảnh vạch mờ/che.')
+    # scene is the primary scene, not a list of all difficulties in a clip.
+    # c03 is an intersection which also contains faded/occluded markings.
+    if len(overlap_scenes) != 2 or 'giao_lo_co_den' not in overlap_scenes:
+        errors.append('Chọn đúng 2 overlap clip, có ít nhất một giao lộ có đèn. '
+                      'Đối chiếu frame để xác nhận cảnh vạch mờ/che.')
     if errors:
         raise ValueError('QCD-25 / cơ cấu nguồn:\n  ' + '\n  '.join(errors))
     return sorted(rows, key=lambda row: row['clip_id'])

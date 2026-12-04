@@ -9,6 +9,10 @@ __pycache__/
 !/cvat_export/.gitkeep
 !/cvat_export/v0/
 !/cvat_export/v1/
+!/cvat_export/official/
+/cvat_export/official/*
+!/cvat_export/official/*.xml
+!/cvat_export/official/export_manifest.json
 /contact_sheet.jpg
 /sources.csv
 /edge_cases.csv

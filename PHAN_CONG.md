@@ -9,7 +9,7 @@ Thư mục `frames/` hiện có đủ `c01`–`c10`, mỗi clip **20 JPG kích t
 - **Clip chung `c01`** là giao lộ đêm, có đèn tín hiệu, đèn pha và phản quang trên mặt đường. Dùng để so cách đặt box quanh đèn và ghi thuộc tính màu khi nhìn rõ. Xem kỹ `001`, `014`, `020`.
 - **Clip chung `c03`** là giao lộ ban ngày có vạch sơn mờ và xe máy đi qua vùng vạch. Dùng để so cách bám vạch khi bị che và phân biệt vạch qua đường với vạch dừng. Xem kỹ `001`, `007`, `014`.
 - **Ba annotator làm cả `c01` và `c03` độc lập**, tổng cộng 6 task CVAT cho phần clip chung. Tám clip còn lại mỗi clip giao một người. Giữ nguyên ID thư mục hiện có.
-- **Trước khi tải frame vào CVAT**, Data lead xác nhận clip có dòng nguồn hợp lệ trong `sources.csv`. Repo hiện chỉ có mẫu CSV. `truonggiangbg00-ctrl` bàn giao nguồn, giấy phép hoặc đồng ý sử dụng và mốc cắt của những clip đã tìm. Trong lúc xác minh nguồn, mỗi người có thể tạo project riêng và nạp bộ nhãn chung.
+- **Trước khi tải frame vào CVAT**, Data lead xác nhận clip có dòng nguồn hợp lệ trong `sources.csv`. Repo đã có `sources.csv`; hai dòng `c01`, `c03` được đánh dấu `overlap=yes`. `truonggiangbg00-ctrl` bàn giao nguồn, giấy phép hoặc đồng ý sử dụng và mốc cắt của những clip đã tìm. Trong lúc xác minh nguồn, mỗi người có thể tạo project riêng và nạp bộ nhãn chung.
 
 ## 2. Phân công và trọng tâm gán nhãn từng clip
 

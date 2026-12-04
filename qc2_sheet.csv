@@ -1,12 +1,12 @@
 entry_type,clip_id,frame,track_id,label,reviewer,rule_code,severity,result,evidence,note
-label,c03,0,0,drivable,,QCV-24,,checked_draft,day20_c03_001.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
-label,c03,0,4,traffic_light,,QCV-22,,checked_draft,day20_c03_001.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
-label,c03,5,0,drivable,,QCV-24,,checked_draft,day20_c03_006.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
-label,c03,5,1,crosswalk,,QCV-24,,checked_draft,day20_c03_006.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
-label,c03,10,0,drivable,,QCV-24,,checked_draft,day20_c03_011.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
-label,c03,10,1,crosswalk,,QCV-24,pending,needs_review,day20_c03_011.jpg | draft/day20_c03_draft.xml,Rà sát mép xa bên phải của cụm crosswalk tại vùng xe máy che.
-label,c03,15,0,drivable,,QCV-24,,checked_draft,day20_c03_016.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
-label,c03,15,5,traffic_sign,,QCV-24,,checked_draft,day20_c03_016.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
+label,c03,0,0,drivable,,QCV-24,,checked_draft,day20_c03_001.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,0,4,traffic_light,,QCV-22,,checked_draft,day20_c03_001.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,5,0,drivable,,QCV-24,,checked_draft,day20_c03_006.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,5,1,crosswalk,,QCV-24,,checked_draft,day20_c03_006.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,10,0,drivable,,QCV-24,,checked_draft,day20_c03_011.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,10,1,crosswalk,,QCV-24,pending,needs_review,day20_c03_011.jpg | draft/day20_c03_draft.xml,Rà sát mép xa bên phải của cụm crosswalk tại vùng xe máy che. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,15,0,drivable,,QCV-24,,checked_draft,day20_c03_016.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
+label,c03,15,5,traffic_sign,,QCV-24,,checked_draft,day20_c03_016.jpg | draft/day20_c03_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu. Clip chung c03: không tính vào mẫu >=60 nhãn clip riêng.
 label,c04,0,0,drivable,,QCV-24,,checked_draft,day20_c04_001.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
 label,c04,3,0,drivable,,QCV-24,,checked_draft,day20_c04_004.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.
 label,c04,5,0,drivable,,QCV-24,,checked_draft,day20_c04_006.jpg | draft/day20_c04_draft.xml,Đã đối chiếu hình và trạng thái trên frame mẫu. Chờ Reviewer duyệt mẫu.

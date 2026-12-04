@@ -5,7 +5,7 @@ Triển khai theo `../Lab_Day_20.html`. Bắt đầu với Task 0 và bản nhá
 ## Task 0 · Nguồn và frame
 
 1. Đặt video ngang ≥ 720p của 10 nguồn khác nhau vào `raw/` theo tên `v01.mp4` đến `v10.mp4`. Điền nguồn, giấy phép/đồng ý, địa điểm, mốc bắt đầu và điều kiện quay trong `sources.csv`. Với video tự quay, ghi ngày ở `recorded_date` và thiết bị ở `note`. Với nguồn CC, ghi tên kênh ở `note`. Xác minh giấy phép/đồng ý trên nguồn gốc, cả khi script báo đủ trường.
-2. Chọn một loại cảnh chính mỗi clip, mỗi loại ít nhất 2 clip. Giá trị `scene` gồm `giao_lo_co_den`, `vach_ro`, `hem_vach_mo` (gồm cảnh không vạch hoặc vạch bị che) và `nhieu_bien`. Ghi `yes` cho hai overlap clip khó thuộc nhóm giao lộ có đèn và hẻm/vạch mờ hoặc bị che, ghi `no` cho clip riêng. Ghi điều kiện ngày/đêm/mưa trong `conditions`.
+2. Chọn một loại cảnh chính mỗi clip, mỗi loại ít nhất 2 clip. Giá trị `scene` gồm `giao_lo_co_den`, `vach_ro`, `hem_vach_mo` (gồm cảnh không vạch hoặc vạch bị che) và `nhieu_bien`. Ghi `yes` cho hai clip chung `c01`, `c03`, ghi `no` cho clip riêng. `scene` ghi cảnh chính; độ khó do vạch mờ hoặc bị che cần đối chiếu frame và ghi trong `note`. Ghi điều kiện ngày/đêm/mưa trong `conditions`.
 3. Trong terminal PowerShell của VS Code, chạy các lệnh sau sau khi điền nguồn. Dùng Python 3.10+ và FFmpeg/FFprobe trên `PATH`. Thay `teamA` bằng mã nhóm. Với bản portable, truyền `--ffmpeg` và `--ffprobe` cùng đường dẫn đến hai tệp `.exe`.
 
 ```powershell
@@ -18,7 +18,7 @@ python code/prepare_data.py check --team teamA
 
 Nếu `raw/` lưu một trích đoạn từ video Creative Commons dài, `start_time` dẫn đến mốc cắt trên video gốc và `local_start_time` là vị trí tương ứng trong tệp cục bộ. Để trống `local_start_time` khi dùng video gốc đầy đủ. Ghi thao tác trích đoạn và bỏ âm thanh trong `note`.
 
-Bộ video đã chuẩn bị gồm 10 nguồn YouTube có giấy phép CC BY ngay trên trang video. Các tệp trong `raw/` là trích đoạn 6 giây. `sources.csv` ghi tên kênh, URL và mốc cắt gốc. Hai overlap clip là `c01` (giao lộ có đèn ban đêm) và `c02` (vạch bị che trong dòng xe). Frame đã xuất dùng tiền tố `day20`. Có thể chạy `python code/prepare_data.py check --team day20` khi FFprobe nằm trên `PATH`. [Giấy phép Creative Commons trên YouTube](https://support.google.com/youtube/answer/2797468)
+Bộ video đã chuẩn bị gồm 10 nguồn YouTube có giấy phép CC BY ngay trên trang video. Các tệp trong `raw/` là trích đoạn 6 giây. `sources.csv` ghi tên kênh, URL và mốc cắt gốc. Hai overlap clip là `c01` (giao lộ có đèn ban đêm) và `c03` (giao lộ ban ngày, vạch mờ và xe máy che vùng vạch). Frame đã xuất dùng tiền tố `day20`. Có thể chạy `python code/prepare_data.py check --team day20` khi FFprobe nằm trên `PATH`. [Giấy phép Creative Commons trên YouTube](https://support.google.com/youtube/answer/2797468)
 
 ## Task 1–3 · Guideline, pre-label và Round 1
 

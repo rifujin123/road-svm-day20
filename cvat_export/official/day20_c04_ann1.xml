@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>34</id>
+      <name>day20_c04_ann1</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 05:15:32.857631+00:00</created>
+      <updated>2026-12-04 10:34:05.482567+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>34</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://localhost:8080/api/jobs/34</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>letuankhoi</username>
+        <email>tuankhoi000@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#FFC107</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+solid
+dashed
+double_solid
+double_dashed
+solid_dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+white
+yellow</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#00BCD4</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#4CAF50</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+red
+yellow
+green
+off</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#F44336</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+prohibition
+warning
+mandatory
+guide
+supplementary</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#AB47BC</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 11:19:02.033804+00:00</dumped>
+  </meta>
+  <track id="0" label="drivable" source="file">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="164.00,719.00;276.00,601.00;355.00,540.00;379.00,498.00;381.00,478.00;448.00,483.00;535.00,518.00;661.00,594.00;821.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="167.80,719.00;281.60,602.20;354.60,538.20;375.60,495.20;377.20,479.20;445.20,484.60;535.20,518.60;662.00,593.80;828.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="2" keyframe="0" outside="0" occluded="0" points="171.60,719.00;287.20,603.40;351.40,544.80;357.00,528.00;372.20,492.40;373.40,480.40;442.40,486.20;535.40,519.20;663.00,593.60;835.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="175.40,719.00;292.80,604.60;349.60,547.20;358.00,522.00;368.80,489.60;369.60,481.60;439.60,487.80;535.60,519.80;664.00,593.40;842.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="179.20,719.00;298.40,605.80;347.80,549.60;359.00,516.00;365.60,484.80;436.80,489.40;535.80,520.40;665.00,593.20;849.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="183.00,719.00;304.00,607.00;346.00,552.00;360.00,510.00;362.00,484.00;434.00,491.00;536.00,521.00;666.00,593.00;856.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="188.00,719.00;311.00,609.00;353.00,552.20;367.60,509.40;369.60,485.60;441.20,489.80;547.60,523.80;677.60,596.40;861.20,719.00" z_order="0">
+    </polygon>
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="193.00,719.00;318.00,611.00;360.00,552.40;375.20,508.80;376.40,493.20;378.00,481.20;448.40,488.60;559.20,526.60;689.20,599.80;866.40,719.00" z_order="0">
+    </polygon>
+    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="198.00,719.00;325.00,613.00;367.00,552.60;382.80,508.20;383.60,497.80;386.00,479.80;455.60,487.40;570.80,529.40;700.80,603.20;871.60,719.00" z_order="0">
+    </polygon>
+    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="203.00,719.00;332.00,615.00;374.00,552.80;390.40,507.60;390.80,502.40;394.00,478.40;462.80,486.20;582.40,532.20;712.40,606.60;876.80,719.00" z_order="0">
+    </polygon>
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="208.00,719.00;339.00,617.00;381.00,553.00;398.00,507.00;402.00,477.00;470.00,485.00;594.00,535.00;724.00,610.00;882.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="213.40,719.00;338.80,615.60;382.80,552.20;398.00,507.00;401.20,476.40;470.00,484.20;593.40,531.60;724.80,608.60;879.40,719.00" z_order="0">
+    </polygon>
+    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="218.80,719.00;338.60,614.20;384.60,551.40;398.00,507.00;400.40,475.80;470.00,483.40;592.80,528.20;725.60,607.20;876.80,719.00" z_order="0">
+    </polygon>
+    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="224.20,719.00;338.40,612.80;386.40,550.60;398.00,507.00;399.60,475.20;470.00,482.60;592.20,524.80;726.40,605.80;874.20,719.00" z_order="0">
+    </polygon>
+    <polygon frame="14" keyframe="0" outside="0" occluded="0" points="229.60,719.00;338.20,611.40;388.20,549.80;398.00,507.00;398.80,474.60;470.00,481.80;591.60,521.40;727.20,604.40;871.60,719.00" z_order="0">
+    </polygon>
+    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="235.00,719.00;338.00,610.00;390.00,549.00;398.00,507.00;398.00,474.00;470.00,481.00;591.00,518.00;728.00,603.00;869.00,719.00" z_order="0">
+    </polygon>
+    <polygon frame="16" keyframe="0" outside="0" occluded="0" points="219.00,719.00;323.50,614.00;379.00,548.25;389.50,507.25;392.50,474.25;463.50,480.00;585.50,520.00;724.00,604.50;867.25,719.00" z_order="0">
+    </polygon>
+    <polygon frame="17" keyframe="0" outside="0" occluded="0" points="203.00,719.00;309.00,618.00;368.00,547.50;381.00,507.50;387.00,474.50;457.00,479.00;580.00,522.00;720.00,606.00;865.50,719.00" z_order="0">
+    </polygon>
+    <polygon frame="18" keyframe="0" outside="0" occluded="0" points="187.00,719.00;294.50,622.00;357.00,546.75;372.50,507.75;381.50,474.75;450.50,478.00;574.50,524.00;716.00,607.50;863.75,719.00" z_order="0">
+    </polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="171.00,719.00;280.00,626.00;346.00,546.00;364.00,508.00;376.00,475.00;444.00,477.00;569.00,526.00;712.00,609.00;862.00,719.00" z_order="0">
+    </polygon>
+  </track>
+</annotations>

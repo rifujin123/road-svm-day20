@@ -1,6 +1,6 @@
 # Guideline v0 · Nhãn phần tử đường trên video
 
-**Phụ trách theo phân công:** `quangts2531`. **Trạng thái:** bản v0 để nhóm rà soát. Bộ dữ liệu đang dùng gồm 10 clip × 20 JPG. Hai clip overlap theo `sources.csv` là `c01` (giao lộ đêm có đèn) và `c02` (vạch mờ hoặc bị xe che).
+**Phụ trách theo phân công:** `quangts2531`. **Trạng thái:** bản v0 để nhóm rà soát. Bộ dữ liệu đang dùng gồm 10 clip × 20 JPG. Hai clip overlap theo `sources.csv` là `c01` (giao lộ đêm có đèn) và `c03` (giao lộ ban ngày, vạch mờ và xe máy che vùng vạch).
 
 | Lớp | Hình và thuộc tính | Quy tắc vẽ |
 | --- | --- | --- |

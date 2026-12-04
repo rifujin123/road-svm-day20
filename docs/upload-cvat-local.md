@@ -28,7 +28,7 @@ python code/upload_cvat_local.py
 Choose a different annotator suffix and upload only selected clips:
 
 ```powershell
-python code/upload_cvat_local.py --annotator ann2 --clips c01 c02
+python code/upload_cvat_local.py --project-name day20_ann2 --annotator ann2 --clips c01 c03
 ```
 
 Use an existing project by ID (the project's labels and attributes must match
