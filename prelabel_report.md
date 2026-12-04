@@ -2,11 +2,36 @@
 
 **Phụ trách theo phân công:** `lamtrunghieu03`. **Dữ liệu:** 20 JPG, rộng 1280 px, 5 fps.
 
-Đã thử khởi động môi trường YOLO26 cho `c06`. Windows Application Control chặn `torch/c10.dll` khi nạp PyTorch (`WinError 4551`), nên quá trình suy luận chưa tạo XML model. Phương án thực tế của Task 2 là gán tay từ các frame đã có. Bản cục bộ [day20_c06_draft.xml](cvat_export/draft/day20_c06_draft.xml) có 8 track gồm 1 vùng xe chạy, 2 vạch làn, 3 đầu đèn và 2 biển.
+Clip thử `c06` (đường nhiều làn dẫn tới giao lộ, ban ngày, 20 frame) · Model YOLO26n học trên COCO, chạy CPU, `conf ≥ 0,25`, `imgsz 1280`, ghép track bằng IoU/khoảng cách tâm ([`code/prelabel_yolo.py`](code/prelabel_yolo.py)) · Lớp chạy `traffic_light` (COCO 9) và `traffic_sign` (COCO 11 *stop sign*, model bắt cả biển tròn đỏ) · File trước `cvat_export/day20_c06_model.xml` (19 track) · File sau `cvat_export/day20_c06_reviewed.xml` (xuất sau khi sửa trong CVAT)
 
-| Track model đã duyệt | Giữ | Sửa | Xóa | Bỏ sót | ID switch trước sửa |
+| Track model đã duyệt | Giữ | Sửa | Xóa | Bỏ sót trên cả clip | ID switch trước sửa |
 | --- | --- | --- | --- | --- | --- |
-| Chưa có đầu ra model | Chưa đo | Chưa đo | Chưa đo | Chưa đo | Chưa đo |
+| 10 (ID 0–9) | 0 (0%) | 4 (40%) | 6 (60%) | ≥ 6 đối tượng đèn/biển, cộng toàn bộ `lane`, `drivable`, `crosswalk` | 4 |
+
+- **Sửa (4):**
+  - `t0` là biển cấm đỗ, bị vỡ ra các track `t5`, `t6`, `t7`, nên phải nối lại và đặt `group=prohibition`.
+  - `t1` là biển cấm xe tải, bị vỡ ra `t8`, cũng phải nối lại và đặt `group=prohibition`.
+  - `t2` và `t3` là hai đèn trên giàn trước tháp đồng hồ. Box đúng, chỉ cần đặt `color`.
+- Model không xuất thuộc tính, mọi giá trị đều để `unknown`, nên không track nào được tính là giữ nguyên.
+- **Xóa (6):**
+  - `t4`, `t9`: model nhận nhầm giá kẹp điện thoại hoặc tay lái ở mép dưới ảnh là đèn.
+  - `t5`, `t6`, `t7`, `t8`: là mảnh vỡ của cùng một biển, sẽ gộp vào `t0` và `t1`.
+- **ID switch (4):** biển cấm đỗ đổi ID 3 lần (`t0` → `t5` → `t6` → `t7`, frame XML 3–6), biển cấm xe tải đổi 1 lần (`t1` → `t8`, frame 7).
+- **9 track còn lại (ID 10–18)** chưa nằm trong mẫu duyệt. Đa số chỉ kéo dài 1–3 frame quanh giàn đèn ở frame 9–19, nên cần rà khi sửa trong CVAT.
+
+**Bản gán tay đối chiếu.** Trước đó, trên máy Windows, Application Control chặn `torch/c10.dll` (`WinError 4551`) nên chưa chạy được model. Nhóm đã có bản gán tay [day20_c06_draft.xml](cvat_export/draft/day20_c06_draft.xml) gồm 8 track: 1 vùng xe chạy, 2 vạch làn, 3 đầu đèn và 2 biển. Dùng bản này làm nền khi sửa bản model thành `day20_c06_reviewed.xml`. Model đã chạy lại trên Linux (CPU).
+
+Các số trên lấy từ ảnh crop và preview có vẽ box, chưa đo bằng công cụ. Sau khi sửa trong CVAT, xuất bản đã sửa, lập `track_map.csv` (hai cột `pre_id,reviewed_id`) rồi chạy lệnh sau để xác nhận số liệu:
+
+```powershell
+python code/measure.py --output prelabel_counts.json prelabel cvat_export/day20_c06_model.xml cvat_export/day20_c06_reviewed.xml --track-map track_map.csv
+```
+
+| Clip/frame | Lớp bỏ sót | Dấu hiệu quan sát được | Mã edge case |
+| --- | --- | --- | --- |
+| `c06/001` (XML 0) | `traffic_light` | Frame đầu không có detection nào. Cụm đèn đỏ trên giàn trước tháp chỉ rộng khoảng 6–8 px, đến frame XML 1 model mới bắt được. Ba đầu đèn trên giàn bên trái, nhìn thấy mặt sau, cũng bị bỏ qua. | Cần thêm: đèn quay lưng có gán không |
+| `c06/001`–`007` | `traffic_sign` | Biển chỉ dẫn xanh có mũi tên ở góc trên bên phải và các biển xanh hình chữ nhật đều bị bỏ sót, vì COCO chỉ có lớp *stop sign*, model chỉ bắt được biển tròn viền đỏ. | — |
+| `c06/020` (XML 19) | `crosswalk`, `lane`, `drivable` | Vạch qua đường mờ ở cửa giao lộ, các vạch đứt nét và vùng xe chạy đều không có trong COCO, nên toàn bộ phải gán tay. | — |
 
 | Frame JPG | Ca cần rà trong bản gán tay | Đối chiếu |
 | --- | --- | --- |
@@ -14,4 +39,7 @@
 | `011` | Vạch đứt, mũi tên rẽ và xe đi trước nằm sát nhau | So biên vạch ở `006` và `016`. Mũi tên nằm ngoài bộ lớp. |
 | `020` | Chữ số đỏ trên giàn nằm sát đầu đèn | Gán thân đầu đèn và giữ bộ đếm ngoài box. Xem `EC-06`. |
 
-**Phương án vòng 1:** sử dụng bản gán tay để thành viên phụ trách rà trong CVAT. Các tỷ lệ thử nghiệm cần XML đầu ra model trước khi sửa và bảng ghép track sau khi duyệt.
+**Phương án cho Round 1:** chỉ giữ bản pre-label cho `traffic_light`, còn lại gán tay.
+
+1. Hai đèn chính có box ổn định suốt 16–19 frame, nên giữ box và chỉ đặt màu thì nhanh hơn vẽ lại.
+2. Biển bị vỡ track liên tục, model bỏ sót biển xanh, và không có vạch, vùng xe chạy hay vạch qua đường. Sửa phần này mất công hơn gán tay từ đầu theo guideline, nên với biển và ba lớp hình học, nhóm gán tay.
