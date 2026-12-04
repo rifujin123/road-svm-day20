@@ -2,6 +2,8 @@
 
 Nhóm 4–5 người thu thập 10 video giao thông Việt Nam, cắt thành 10 clip × 20 frame, gán nhãn trên CVAT và kiểm định kết quả trước khi nộp trên Drive. Xem [lịch buổi, form đề xuất và quy tắc QC](docs/huong-dan-buoi-lab.md).
 
+Nhóm hiện tại dùng [bảng phân công theo clip](PHAN_CONG.md) và [guideline chung](guideline.md). Mỗi thành viên tạo project CVAT riêng và nạp [cùng file cấu hình nhãn](cvat_labels.json).
+
 ## Phân công và chuẩn bị trước buổi
 
 | Vai | Việc phụ trách | Clip riêng nếu nhóm 4 người | Clip riêng nếu nhóm 5 người |
