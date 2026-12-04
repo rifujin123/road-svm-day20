@@ -1,1 +1,2 @@
 Pillow>=10
+cvat-sdk>=2.0
