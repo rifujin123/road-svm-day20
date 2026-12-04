@@ -1,40 +1,86 @@
-# Báo cáo IAA tạm thời — vòng v0
+# Báo cáo IAA — Ann1 official (v0), Ann2/Ann3 v0
 
-**Trạng thái: TẠM THỜI.** Báo cáo này so sánh cặp ann2 ↔ ann3 hiện có; chưa phải IAA đầy đủ của ba annotator.
+**Cập nhật:** 2026-12-04
+**Trạng thái:** Đã chạy đủ sáu phép so sánh đôi trên XML hiện có: Ann1 official với Ann2/Ann3 v0, và Ann2 với Ann3 v0. Ann1 là mốc official và thuộc vòng v0 theo xác nhận của người dùng.
 
-**Phạm vi đã chốt:** c01 và c03 là hai clip chung, thống nhất trong PHAN_CONG.md, README.md và sources.csv. c02 và c04 là clip riêng của ann1. File v0/day20_c02_ann2.xml được giữ lại như bản bổ sung; không tính vào IAA hai clip chung.
+## Phạm vi và giới hạn dữ liệu
 
-## Kết quả pairwise hiện có
+| Vai trò | XML dùng | Trạng thái |
+| --- | --- | --- |
+| Ann1 official (v0) | `cvat_export/official/day20_c01_ann1.xml`, `day20_c03_ann1.xml` | Vai trò là mốc official, vòng là v0 theo xác nhận của người dùng. File nằm trong thư mục export official và đã được rà; tài liệu ghi c01 khởi tạo từ draft, c03 từ XML v1 có sẵn. |
+| Ann2 | `cvat_export/v0/day20_c01_ann2.xml`, `day20_c03_ann2.xml` | Bản đặt trong v0. |
+| Ann3 | `cvat_export/v0/day20_c01_ann3.xml`, `day20_c03_ann3.xml` | Bản đặt trong v0. c03 đã được sửa rồi export lại; kết quả phản ánh XML mới nhất, không phải snapshot ban đầu chưa rà. |
 
-| Clip | Cặp XML | Micro F1 | TP / FP / FN | F1 theo lớp | Độ lệch lane | Kappa | ID switch | Flicker |
-| --- | --- | ---: | ---: | --- | --- | --- | ---: | ---: |
-| c01 | ann2 ↔ ann3 | 61.62% | 57 / 42 / 29 | crosswalk 0.0%; drivable 100%; traffic_light 37.8%; traffic_sign 100% | Không có cặp lane | traffic_light.color 1.00 (17 cặp); traffic_sign.group null (20 cặp) | 0 | 0 ở cả hai XML |
-| c03 | ann2 ↔ ann3 | 41.67% | 25 / 36 / 34 | crosswalk 7.4%; drivable 100%; lane 40%; traffic_light 7.1%; traffic_sign 0% | 3.84 px (3 cặp) | lane.color/style null (3 cặp); traffic_light.color null (1 cặp) | 0 | 0 ở cả hai XML |
+Các dòng Ann1 official (v0) so với Ann2/Ann3 v0 là mức khớp với mốc official; Ann2–Ann3 là IAA đôi giữa hai bộ v0. Ann1 official đã được rà và có nguồn khởi tạo được ghi từ draft/v1; XML Ann3 c03 cũng đã sửa sau lần đo trước. Chưa có file team-gold riêng trong repo, nên không gọi các kết quả so với official là accuracy so với gold.
 
-Các giá trị kappa trả về null được giữ nguyên như kết quả của measure.py; số cặp thuộc tính nhỏ nên không kết luận từ chúng. Công cụ ghi nhận 32 dòng bất đồng cho c01 và 45 cho c03; đây là các dòng unmatched theo frame/nhãn, không phải số ca đã xác nhận bằng quan sát video.
+## Phương pháp
 
-## Mục cần rà soát bằng hình ảnh
+Chạy `code/measure.py compare` trên từng cặp cùng clip. Ghép một–một theo frame và lớp; box/polygon dùng IoU tối thiểu 0,5, polyline dùng khoảng cách trung bình hai chiều tối đa 5 px. F1 tính từ TP/FP/FN của các nhãn ghép được. Frame XML 0 tương ứng ảnh `_001.jpg`.
 
-- c01: traffic_light có F1 thấp và crosswalk không có cặp khớp. Kiểm tra các frame XML 1 và 7–11 (ảnh _002, _008–_012) cùng các frame có track crosswalk bất đồng.
-- c03: traffic_light, crosswalk và traffic_sign có F1 thấp. Sau lần export mới, crosswalk ở frame XML 13 đã được đặt outside; bước nhảy hình học lớn nhất còn lại trong ann3 là 64.38 px ở frame XML 6 (ảnh _007). Xác nhận trên ảnh/video trước khi ghi là lỗi.
+## Kết quả theo clip
 
-Các frame trên là ứng viên rà soát, chưa phải danh sách ba bất đồng thấp nhất đã được xác nhận.
+| Clip | Cặp so sánh (A vs B) | TP / FP / FN | Micro F1 | F1 theo lớp |
+| --- | --- | ---: | ---: | --- |
+| c01 | Ann1 official (v0) vs Ann2 v0 | 73 / 13 / 26 | 78,92% | crosswalk 0%; drivable 100%; traffic_light 73,3%; traffic_sign 100% |
+| c01 | Ann1 official (v0) vs Ann3 v0 | 83 / 3 / 3 | 96,51% | drivable 100%; traffic_light 93,5%; traffic_sign 100%; crosswalk không có ở cả hai |
+| c01 | Ann2 v0 vs Ann3 v0 | 57 / 42 / 29 | 61,62% | crosswalk 0%; drivable 100%; traffic_light 37,8%; traffic_sign 100% |
+| c03 | Ann1 official (v0) vs Ann2 v0 | 25 / 34 / 36 | 41,67% | crosswalk 7,4%; drivable 100%; lane 40%; traffic_light 7,1%; traffic_sign 0% |
+| c03 | Ann1 official (v0) vs Ann3 v0 | 55 / 4 / 4 | 93,22% | crosswalk 100%; drivable 100%; lane 100%; traffic_light 100%; traffic_sign 60% |
+| c03 | Ann2 v0 vs Ann3 v0 | 25 / 36 / 34 | 41,67% | crosswalk 7,4%; drivable 100%; lane 40%; traffic_light 7,1%; traffic_sign 0% |
+
+Dấu “không có” nghĩa là lớp vắng ở cả hai XML nên không có F1 để tính; không được hiểu là 100%.
+
+### Gộp hai clip
+
+| Cặp | TP / FP / FN | Precision | Recall | Micro F1 |
+| --- | ---: | ---: | ---: | ---: |
+| Ann1 official (v0) vs Ann2 v0 | 98 / 47 / 62 | 67,59% | 61,25% | 64,26% |
+| Ann1 official (v0) vs Ann3 v0 | 138 / 7 / 7 | 95,17% | 95,17% | 95,17% |
+| Ann2 v0 vs Ann3 v0 | 82 / 78 / 63 | 51,25% | 56,55% | 53,77% |
+
+Precision/recall theo đúng thứ tự A vs B trong bảng; F1 không phụ thuộc chiều so sánh. F1 gộp theo lớp:
+
+| Cặp | crosswalk | drivable | lane | traffic_light | traffic_sign |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Ann1 official (v0) vs Ann2 v0 | 4,8% | 100% | 40% | 57,6% | 80% |
+| Ann1 official (v0) vs Ann3 v0 | 100% | 100% | 100% | 94,4% | 86,7% |
+| Ann2 v0 vs Ann3 v0 | 4,8% | 100% | 41,4% | 30,5% | 80% |
+
+## Thuộc tính và theo thời gian
+
+- **Lane:** ở c03, khoảng cách trung bình của các cặp polyline khớp là 3,84 px cho official–Ann2 và Ann2–Ann3; official–Ann3 xấp xỉ 0 px. Mỗi kết quả dựa trên 3, 3 và 8 cặp tương ứng.
+- **Cohen’s kappa:** c01 `traffic_light.color` là 1,00 (n=33 official–Ann2, n=43 official–Ann3, n=17 Ann2–Ann3). Kappa `traffic_sign.group` là null khi thuộc tính không biến thiên. Ở c03, các kappa thuộc tính là null với mẫu nhỏ/hằng; không diễn giải null thành đồng thuận cao.
+- **ID switch:** công cụ ghi nhận 0 cho cả sáu cặp.
+- **Flicker thuộc tính:** 0 chuyển tiếp chưa rà và 0 flicker đã xác nhận trong sáu XML theo `measure.py`. Đây chỉ là kết quả trên các chuyển tiếp thuộc tính có trong file, không thay thế QC hình học hoặc rà video.
+
+## Ba vùng bất đồng ưu tiên rà ảnh
+
+1. **c01 – crosswalk, F1 = 0% giữa Ann2–Ann3.** Ann2 có track ở ảnh `_006–_020`, Ann3 không có track khớp. Ảnh `_010` có vạch qua đường nhìn thấy rõ; rà phạm vi track và quy tắc duy trì/Outside trong cả đoạn.
+2. **c03 – traffic_light, F1 = 7,1% giữa Ann2–Ann3.** Ngay ảnh `_001` có cụm đèn phía trên và đèn bên phải, nhưng hai XML không có shape ghép được ở frame này. Rà box, đối tượng được tính và ID theo chuỗi frame.
+3. **c03 – traffic_sign, F1 = 0% giữa Ann2–Ann3.** Ann3 có các instance mà Ann2 không ghép được, chủ yếu ở ảnh `_011–_020`. Kiểm từng box theo guideline: chỉ biển giao thông, không gán biển quảng cáo/cửa hàng.
+
+**Ca bổ sung:** c03 crosswalk F1 = 7,4%; ở ảnh `_014` Ann2 còn track trong khi Ann3 đã đặt Outside từ frame XML 13. Rà liên tục ảnh `_012–_014` để xác định thời điểm vạch khuất hoặc ra khỏi vùng nhìn.
+
+Đây là các **ứng viên cần reviewer xác nhận**, không phải kết luận lỗi đã được chốt. Ảnh nguồn đã xem tại các frame nêu trên; cần bật annotation trong CVAT hoặc overlay hai XML để xác nhận chính xác box/polygon nào sai.
 
 ## Việc còn thiếu để chốt IAA
 
-1. Bộ v0 hiện có ann2 và ann3 cho c01/c03. Bản ann1 đã rà sửa nằm ở official/day20_c01_ann1.xml và official/day20_c03_ann1.xml; cần xác nhận vòng trước khi đưa vào phép đo v0/v1.
-2. v1 hiện chỉ có c03_ann1.xml. Chưa đủ XML tương ứng để đo v0 → v1 trên cùng cặp annotator và cùng clip.
-3. Khi đủ dữ liệu đúng vòng, chạy các phép so sánh còn lại trên cùng cặp, clip và tập frame giữa v0/v1; chốt ba bất đồng bằng kiểm tra hình ảnh, rồi cập nhật Sheet lớp và báo cáo cuối. Nếu đo tay, dùng frame XML 0, 5, 10, 14, 19.
-4. Sau khi thống nhất và lưu riêng v1, Reviewer chốt day20_c01_team_gold.xml và day20_c03_team_gold.xml.
+1. Nếu rubric yêu cầu IAA của ba annotator độc lập, xác nhận Ann1 official có được tính là một bản gán độc lập hay chỉ là mốc tham chiếu.
+2. Rà ba bất đồng ưu tiên giữa Ann2/Ann3 cùng Reviewer trên video/CVAT; ghi kết luận và cập nhật `edge_cases.csv`/form được duyệt.
+3. Muốn đo v0 → v1, cần các XML v1 của cùng annotator và clip c01/c03; hiện chưa đủ bộ v1 tương ứng.
+4. Nếu nhóm dùng Ann1 official làm gold, Reviewer cần chốt chính thức và lưu rõ tên team-gold; sau đó mới diễn giải so sánh với official thành điểm so với gold.
 
-## Nguồn kết quả
+## Nguồn và tái lập
 
-- c01: cvat_export/v0/day20_c01_ann2.xml và cvat_export/v0/day20_c01_ann3.xml.
-- c03: cvat_export/v0/day20_c03_ann2.xml và bản ann3 vừa export lại từ task CVAT #31.
-- Phép đo: code/measure.py compare. Kết quả là pairwise, tạm thời; không đại diện cho ba annotator đầy đủ.
+- Ann1 official (v0)/reference: `cvat_export/official/day20_c01_ann1.xml`, `cvat_export/official/day20_c03_ann1.xml`.
+- Ann2/Ann3: `cvat_export/v0/day20_c01_ann{2,3}.xml`, `cvat_export/v0/day20_c03_ann{2,3}.xml`.
+- Manifest Ann1: `cvat_export/official/export_manifest.json`.
+- Lệnh ví dụ:
 
-## Bàn giao ann1
+```powershell
+python code/measure.py compare cvat_export/official/day20_c01_ann1.xml cvat_export/v0/day20_c01_ann2.xml
+python code/measure.py compare cvat_export/official/day20_c01_ann1.xml cvat_export/v0/day20_c01_ann3.xml
+python code/measure.py compare cvat_export/v0/day20_c01_ann2.xml cvat_export/v0/day20_c01_ann3.xml
+```
 
-`official/` chứa bản ann1 vừa export sau khi người gán rà sửa. Không tự gán các file này vào v0/v1; cần giữ riêng bản của từng vòng. Bản `v1/day20_c03_ann1.xml` có trước lần export official, không tự coi hai file là cùng bản.
-
-Ann1 được khởi tạo từ draft (c01) và XML v1 có sẵn (c03), rồi người gán rà sửa trên CVAT. Báo cáo phải ghi rõ nguồn khởi tạo; chưa đủ bằng chứng để mô tả ba bản là gán độc lập từ đầu. Kết quả ann2–ann3 phía trên được giữ nguyên; chưa bao gồm ann1.
+Lặp lại ba lệnh trên với `c03`.
