@@ -15,10 +15,10 @@ COLUMNS = (
     'clip_id', 'video_file', 'source_type', 'url_or_owner', 'licence_or_consent',
     'recorded_date', 'location', 'start_time', 'scene', 'conditions', 'overlap', 'note',
 )
-SCENES = {'giao_lo_den', 'vach_ro', 'hem_vach_mo', 'nhieu_bien'}
+SCENES = {'giao_lo_co_den', 'vach_ro', 'hem_vach_mo', 'nhieu_bien'}
 SOURCES = {'tu_quay', 'dashcam_nguoi_than', 'creative_commons'}
 CLIPS = [f'c{i:02d}' for i in range(1, 11)]
-TIME_PATTERN = r'\d{2,}:[0-5]\d:[0-5]\d'
+TIME_PATTERN = r'\d+:[0-5]\d:[0-5]\d'
 
 
 def read_sources(path, expected_count):
@@ -84,7 +84,7 @@ def read_sources(path, expected_count):
 
     if any(count < 2 for count in counts.values()):
         errors.append(f'Mỗi loại cảnh cần ít nhất 2 clip. Hiện có {counts}.')
-    if sorted(overlap_scenes) != ['giao_lo_den', 'hem_vach_mo']:
+    if sorted(overlap_scenes) != ['giao_lo_co_den', 'hem_vach_mo']:
         errors.append('Chọn đúng 2 overlap clip, một giao lộ có đèn và một cảnh vạch mờ/che.')
     if errors:
         raise ValueError('QCD-25 / cơ cấu nguồn:\n  ' + '\n  '.join(errors))

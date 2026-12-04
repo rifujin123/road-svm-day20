@@ -15,6 +15,7 @@ FRAME_COUNT = 20
 WIDTH = 1280
 SOURCE_TYPES = {"tu_quay", "dashcam_nguoi_than", "creative_commons"}
 SCENES = {"giao_lo_co_den", "vach_ro", "hem_vach_mo", "nhieu_bien"}
+TIME_PATTERN = r"\d+:[0-5]\d:[0-5]\d"
 
 
 def read_sources():
@@ -36,8 +37,11 @@ def read_sources():
         for field in ("url_or_owner", "licence_or_consent", "start_time", "scene"):
             if not (row.get(field) or "").strip():
                 raise ValueError(f"{clip}: missing {field}.")
-        if not re.fullmatch(r"\d{2}:[0-5]\d:[0-5]\d", row["start_time"]):
+        if not re.fullmatch(TIME_PATTERN, row["start_time"]):
             raise ValueError(f"{clip}: start_time must use hh:mm:ss.")
+        local_start = row.get("local_start_time") or ""
+        if local_start and not re.fullmatch(TIME_PATTERN, local_start):
+            raise ValueError(f"{clip}: local_start_time must use hh:mm:ss.")
         if row.get("source_type") not in SOURCE_TYPES:
             raise ValueError(f"{clip}: invalid source_type.")
         if row["scene"] not in SCENES:
@@ -60,8 +64,9 @@ def extract(row, team, ffmpeg):
     temp = FRAMES / f".extract-{uuid4().hex}"
     temp.mkdir()
     try:
+        local_start = row.get("local_start_time") or row["start_time"]
         subprocess.run(
-            [ffmpeg, "-hide_banner", "-loglevel", "error", "-ss", row["start_time"],
+            [ffmpeg, "-hide_banner", "-loglevel", "error", "-ss", local_start,
              "-i", str(video), "-map", "0:v:0", "-vf", "fps=5,scale=1280:-2",
              "-frames:v", str(FRAME_COUNT), "-q:v", "2",
              str(temp / f"{team}_{clip}_%03d.jpg")],

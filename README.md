@@ -5,7 +5,7 @@ Triển khai theo `../Lab_Day_20.html`. Bắt đầu với Task 0 và bản nhá
 ## Task 0 · Nguồn và frame
 
 1. Đặt video ngang ≥ 720p của 10 nguồn khác nhau vào `raw/` theo tên `v01.mp4` đến `v10.mp4`. Điền nguồn, giấy phép/đồng ý, địa điểm, mốc bắt đầu và điều kiện quay trong `sources.csv`. Với video tự quay, ghi ngày ở `recorded_date` và thiết bị ở `note`. Với nguồn CC, ghi tên kênh ở `note`. Xác minh giấy phép/đồng ý trên nguồn gốc, cả khi script báo đủ trường.
-2. Chọn một loại cảnh chính mỗi clip, mỗi loại ít nhất 2 clip. Giá trị `scene` gồm `giao_lo_den`, `vach_ro`, `hem_vach_mo` (gồm cảnh không vạch hoặc vạch bị che) và `nhieu_bien`. Ghi `yes` cho hai overlap clip khó thuộc nhóm giao lộ có đèn và hẻm/vạch mờ hoặc bị che, ghi `no` cho clip riêng. Ghi điều kiện ngày/đêm/mưa trong `conditions`.
+2. Chọn một loại cảnh chính mỗi clip, mỗi loại ít nhất 2 clip. Giá trị `scene` gồm `giao_lo_co_den`, `vach_ro`, `hem_vach_mo` (gồm cảnh không vạch hoặc vạch bị che) và `nhieu_bien`. Ghi `yes` cho hai overlap clip khó thuộc nhóm giao lộ có đèn và hẻm/vạch mờ hoặc bị che, ghi `no` cho clip riêng. Ghi điều kiện ngày/đêm/mưa trong `conditions`.
 3. Trong terminal PowerShell của VS Code, chạy các lệnh sau sau khi điền nguồn. Dùng Python 3.10+ và FFmpeg/FFprobe trên `PATH`. Thay `teamA` bằng mã nhóm. Với bản portable, truyền `--ffmpeg` và `--ffprobe` cùng đường dẫn đến hai tệp `.exe`.
 
 ```powershell
