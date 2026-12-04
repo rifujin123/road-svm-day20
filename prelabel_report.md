@@ -7,6 +7,7 @@ Clip thử `c06` (đường nhiều làn dẫn tới giao lộ, ban ngày, 20 fr
 | Track model đã duyệt | Giữ | Sửa | Xóa | Bỏ sót trên cả clip | ID switch trước sửa |
 | --- | --- | --- | --- | --- | --- |
 | 10 (ID 0–9) | 0 (0%) | 4 (40%) | 6 (60%) | ≥ 6 đối tượng đèn/biển, cộng toàn bộ `lane`, `drivable`, `crosswalk` | 4 |
+| **Đo bằng `measure.py`** (bản đối chiếu là bản gán tay `day20_c06_draft.xml`, bảng ghép `cvat_export/c06_track_map.csv`) | 0 (0%) | 3 (30%) | 7 (70%) | 4 track: `drivable`, 2 `lane`, 1 `traffic_sign` | — |
 
 - **Sửa (4):**
   - `t0` là biển cấm đỗ, bị vỡ ra các track `t5`, `t6`, `t7`, nên phải nối lại và đặt `group=prohibition`.
@@ -20,6 +21,8 @@ Clip thử `c06` (đường nhiều làn dẫn tới giao lộ, ban ngày, 20 fr
 - **9 track còn lại (ID 10–18)** chưa nằm trong mẫu duyệt. Đa số chỉ kéo dài 1–3 frame quanh giàn đèn ở frame 9–19, nên cần rà khi sửa trong CVAT.
 
 **Bản gán tay đối chiếu.** Trước đó, trên máy Windows, Application Control chặn `torch/c10.dll` (`WinError 4551`) nên chưa chạy được model. Nhóm đã có bản gán tay [day20_c06_draft.xml](cvat_export/draft/day20_c06_draft.xml) gồm 8 track: 1 vùng xe chạy, 2 vạch làn, 3 đầu đèn và 2 biển. Dùng bản này làm nền khi sửa bản model thành `day20_c06_reviewed.xml`. Model đã chạy lại trên Linux (CPU).
+
+Kết quả đo khác số duyệt bằng mắt một chỗ. Biển cấm xe tải được ghép với `t8` (5 frame) thay vì `t1`, nên `t1` bị tính là xóa. Box của `t0` lệch so với bản gán tay (IoU 0,09), nên `t0` cũng bị tính là xóa. Đèn `t16` chỉ ghép với bản gán tay ở 1 frame.
 
 Các số trên lấy từ ảnh crop và preview có vẽ box, chưa đo bằng công cụ. Sau khi sửa trong CVAT, xuất bản đã sửa, lập `track_map.csv` (hai cột `pre_id,reviewed_id`) rồi chạy lệnh sau để xác nhận số liệu:
 
