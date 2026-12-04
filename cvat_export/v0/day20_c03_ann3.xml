@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 08:08:59.688034+00:00</created>
-      <updated>2026-12-04 08:10:20.110437+00:00</updated>
+      <updated>2026-12-04 08:58:12.639587+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -110,9 +110,9 @@ supplementary</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 08:25:55.469368+00:00</dumped>
+    <dumped>2026-12-04 09:00:39.560309+00:00</dumped>
   </meta>
-  <track id="0" label="drivable" source="file">
+  <track id="0" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="1" points="0.00,699.00;0.00,515.00;263.00,449.00;411.00,424.00;545.00,421.00;672.00,438.00;909.00,485.00;1279.00,593.00;1279.00,702.00;690.00,687.00" z_order="0">
     </polygon>
     <polygon frame="1" keyframe="0" outside="0" occluded="1" points="0.00,699.20;0.00,512.80;256.40,448.00;410.00,423.40;546.80,420.80;674.60,437.40;914.20,485.00;1279.00,594.00;1279.00,701.80;690.00,686.60" z_order="0">
@@ -135,13 +135,13 @@ supplementary</values>
     </polygon>
     <polygon frame="10" keyframe="1" outside="0" occluded="1" points="0.00,698.00;0.00,493.00;209.00,440.00;390.00,410.00;548.00,409.00;705.00,424.00;950.00,463.00;1279.00,515.00;1279.00,698.00;690.00,683.00" z_order="0">
     </polygon>
-    <polygon frame="11" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,490.20;206.60,438.40;386.20,409.40;545.60,408.20;709.80,423.40;954.00,459.60;1279.00,506.80;1279.00,698.00;690.00,682.40" z_order="0">
+    <polygon frame="11" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,490.20;211.90,445.38;388.33,415.50;540.20,419.08;705.40,434.62;954.00,459.60;1279.00,506.80;1279.00,698.00;690.00,682.40" z_order="0">
     </polygon>
-    <polygon frame="12" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,487.40;204.20,436.80;382.40,408.80;543.20,407.40;714.60,422.80;958.00,456.20;1279.00,498.60;1279.00,698.00;690.00,681.80" z_order="0">
+    <polygon frame="12" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,487.40;214.80,450.75;386.65,421.00;532.40,429.15;705.80,445.25;958.00,456.20;1279.00,498.60;1279.00,698.00;690.00,681.80" z_order="0">
     </polygon>
-    <polygon frame="13" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,484.60;201.80,435.20;378.60,408.20;540.80,406.60;719.40,422.20;962.00,452.80;1279.00,490.40;1279.00,698.00;690.00,681.20" z_order="0">
+    <polygon frame="13" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,484.60;217.70,456.12;384.98,426.50;524.60,439.23;706.20,455.88;962.00,452.80;1279.00,490.40;1279.00,698.00;690.00,681.20" z_order="0">
     </polygon>
-    <polygon frame="14" keyframe="0" outside="0" occluded="1" points="0.00,698.00;0.00,481.80;199.40,433.60;374.80,407.60;538.40,405.80;724.20,421.60;966.00,449.40;1279.00,482.20;1279.00,698.00;690.00,680.60" z_order="0">
+    <polygon frame="14" keyframe="1" outside="0" occluded="1" points="0.00,698.00;0.00,481.80;220.60,461.50;383.30,432.00;516.80,449.30;706.60,466.50;966.00,449.40;1279.00,482.20;1279.00,698.00;690.00,680.60" z_order="0">
     </polygon>
     <polygon frame="15" keyframe="1" outside="0" occluded="1" points="0.00,698.00;0.00,479.00;197.00,432.00;371.00,407.00;536.00,405.00;729.00,421.00;970.00,446.00;1279.00,474.00;1279.00,698.00;690.00,680.00" z_order="0">
     </polygon>
@@ -154,7 +154,7 @@ supplementary</values>
     <polygon frame="19" keyframe="1" outside="0" occluded="1" points="0.00,698.00;0.00,468.00;165.00,433.00;352.00,406.00;516.00,402.00;716.00,413.00;958.00,443.00;1279.00,458.00;1279.00,696.00;690.00,682.00" z_order="0">
     </polygon>
   </track>
-  <track id="1" label="crosswalk" source="file">
+  <track id="1" label="crosswalk" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="1" points="116.00,491.00;918.00,481.00;973.00,501.00;63.00,520.00" z_order="0">
     </polygon>
     <polygon frame="1" keyframe="0" outside="0" occluded="1" points="113.50,493.00;930.00,480.50;984.00,512.00;50.00,528.50" z_order="0">
@@ -181,7 +181,7 @@ supplementary</values>
     </polygon>
     <polygon frame="12" keyframe="1" outside="0" occluded="1" points="88.00,643.00;1125.00,609.00;1279.00,650.00;48.00,686.00" z_order="0">
     </polygon>
-    <polygon frame="13" keyframe="1" outside="0" occluded="1" points="0.00,685.00;305.00,664.00;386.00,674.00;0.00,704.00" z_order="0">
+    <polygon frame="13" keyframe="1" outside="1" occluded="1" points="0.00,685.00;305.00,664.00;386.00,674.00;0.00,704.00" z_order="0">
     </polygon>
     <polygon frame="14" keyframe="1" outside="1" occluded="0" points="0.00,685.00;305.00,664.00;386.00,674.00;0.00,704.00" z_order="0">
     </polygon>
@@ -258,20 +258,20 @@ supplementary</values>
       <attribute name="color">green</attribute>
     </box>
   </track>
-  <track id="5" label="traffic_sign" source="file">
+  <track id="5" label="traffic_sign" source="manual">
     <box frame="10" keyframe="1" outside="0" occluded="0" xtl="593.00" ytl="418.00" xbr="608.00" ybr="441.00" z_order="0">
       <attribute name="group">prohibition</attribute>
     </box>
-    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="592.80" ytl="416.20" xbr="608.40" ybr="439.60" z_order="0">
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="588.95" ytl="404.91" xbr="604.55" ybr="428.31" z_order="0">
       <attribute name="group">prohibition</attribute>
     </box>
-    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="592.60" ytl="414.40" xbr="608.80" ybr="438.20" z_order="0">
+    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="584.90" ytl="391.82" xbr="601.10" ybr="415.62" z_order="0">
       <attribute name="group">prohibition</attribute>
     </box>
-    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="592.40" ytl="412.60" xbr="609.20" ybr="436.80" z_order="0">
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="580.85" ytl="378.73" xbr="597.65" ybr="402.93" z_order="0">
       <attribute name="group">prohibition</attribute>
     </box>
-    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="592.20" ytl="410.80" xbr="609.60" ybr="435.40" z_order="0">
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="582.02" ytl="378.69" xbr="599.42" ybr="403.29" z_order="0">
       <attribute name="group">prohibition</attribute>
     </box>
     <box frame="15" keyframe="1" outside="0" occluded="0" xtl="592.00" ytl="409.00" xbr="610.00" ybr="434.00" z_order="0">
