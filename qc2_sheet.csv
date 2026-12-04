@@ -84,3 +84,16 @@ dataset,c09,,,,,QCD-27,,pass,frames/c09/,"20/20 JPEG đúng tên, 1280 × 720, k
 dataset,c10,,,,,QCD-25,,pass,sources.csv,CC BY trong dữ liệu lưu trang nguồn của kênh Vietnam Silent Routes.
 dataset,c10,,,,,QCD-27,,pass,frames/c10/,"20/20 JPEG đúng tên, 1280 × 720, khớp byte khi cắt lại."
 dataset,c01/c08,,,,,QCD-26,,pass,"present.pdf, trang 4","Hai ảnh dùng vùng cắt quanh đèn và biển. Không có mặt người, biển số hoặc GPS trong vùng cắt."
+qc,c01,0-19,1,traffic_light,lamtrunghieu03,QCV-22,,pass,day20_c01_001…020.jpg | draft/day20_c01_draft.xml,"Đèn xanh suốt clip, nhãn giữ green, không có lần đổi thuộc tính."
+qc,c01,0-13,2,traffic_light,lamtrunghieu03,QCV-22,,pass,day20_c01_001…014.jpg | draft/day20_c01_draft.xml,"Đèn đỏ ở mọi frame đã xem (0, 3, 6, 9, 12), nhãn giữ red."
+qc,c01,0-13,3,traffic_light,lamtrunghieu03,QCV-22,,pass,day20_c01_001…014.jpg | draft/day20_c01_draft.xml,"Đèn xanh ở frame 0–9, nhãn giữ green."
+qc,c01,12,3,traffic_light,lamtrunghieu03,QCV-24,pending,needs_review,day20_c01_013.jpg | draft/day20_c01_draft.xml,Box ở frame 12 không còn chứa đầu đèn (camera quay). Cân nhắc đặt outside từ frame 12.
+qc,c06,0-19,3|4|5,traffic_light,lamtrunghieu03,QCV-22,,pass,day20_c06_001/007/014/020.jpg | draft/day20_c06_draft.xml,"Ba đầu đèn trên giàn đều đỏ ở các frame đã xem, nhãn giữ red."
+qc,c03,13,1,crosswalk,lamtrunghieu03,QCV-23,minor,fail,"day20_c03_013.jpg, day20_c03_014.jpg | draft/day20_c03_draft.xml",Polygon co từ hết bề ngang xuống một dải nhỏ ở góc trái dưới (lệch 847 px) khi vạch đi khuất dưới xe. Đặt outside từ frame 13 hoặc thu nhỏ dần.
+qc,c09,1-19,8,lane,lamtrunghieu03,QCV-23,minor,fail,day20_c09_002.jpg…020.jpg | v0/day20_c09_reviewer.xml,"Keyframe xen kẽ giữa nét dài sát xe và đoạn ngắn ở xa, nhảy 47–257 px (frame 3, 8, 14, 19). Vẽ lại cùng một phạm vi nét ở mọi keyframe."
+qc,c09,1-19,8,lane,lamtrunghieu03,QCV-21,pending,needs_review,"day20_c09_003.jpg, day20_c09_014.jpg | v0/day20_c09_reviewer.xml","Kiểm xem đoạn ngắn có thuộc cùng vạch với nét dài không. Nếu khác vạch, tách track."
+qc,c02,16,0,drivable,lamtrunghieu03,QCV-23,,pass,"day20_c02_016.jpg, day20_c02_017.jpg | draft/day20_c02_draft.xml","Mép phải dịch 49 px theo xe buýt che vùng đường, có căn cứ trên ảnh."
+qc,c02,16,2,lane,lamtrunghieu03,QCV-23,,pass,"day20_c02_016.jpg, day20_c02_017.jpg | draft/day20_c02_draft.xml","Đoạn vạch cạnh xe buýt dịch 31 px theo chuyển động xe, nét vẫn bám vệt sơn."
+qc,c06,11,2,lane,lamtrunghieu03,QCV-23,,pass,"day20_c06_011.jpg, day20_c06_012.jpg | draft/day20_c06_draft.xml",Nét dịch 91 px khi xe quay đổi hướng. Nét ở frame 11 vẫn bám vạch đứt.
+qc,c04|c05|c07|c08,,,lane|drivable,lamtrunghieu03,QCV-23,,pass,measure.py qc trên draft/,"Ứng viên lệch 11–60 px là bước nội suy đều giữa hai keyframe cách 5 frame, khớp chuyển động xe. Không thấy nhảy đơn lẻ."
+qc,c01|c02|c03|c04|c05|c06|c07|c08|c09|c10,,,,lamtrunghieu03,QCV-22,,pass,measure.py qc trên draft/ và v0/,"Không có lần đổi thuộc tính nào trong 10 XML, flicker = 0."
