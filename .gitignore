@@ -7,6 +7,8 @@ __pycache__/
 !/frames/.gitkeep
 /cvat_export/*
 !/cvat_export/.gitkeep
+!/cvat_export/v0/
+!/cvat_export/v1/
 /contact_sheet.jpg
 /sources.csv
 /edge_cases.csv
