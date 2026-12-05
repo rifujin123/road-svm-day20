@@ -1,0 +1,9 @@
+[
+  {
+    "clip": "c10",
+    "source": "cvat_export/working/day20_c10_working.xml",
+    "test_task": 39,
+    "tracks": 4,
+    "issues": []
+  }
+]

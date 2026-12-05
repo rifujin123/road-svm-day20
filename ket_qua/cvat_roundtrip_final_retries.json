@@ -1,0 +1,16 @@
+[
+  {
+    "clip": "c01",
+    "source": "cvat_export/team_gold_candidate/day20_c01_candidate.xml",
+    "test_task": 47,
+    "tracks": 6,
+    "issues": []
+  },
+  {
+    "clip": "c09",
+    "source": "cvat_export/working/day20_c09_working.xml",
+    "test_task": 48,
+    "tracks": 12,
+    "issues": []
+  }
+]

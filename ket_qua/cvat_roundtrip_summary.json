@@ -1,0 +1,85 @@
+{
+  "description": "Native CVAT 1.1 import / CVAT for video 1.1 export; geometry tolerance 1px. Not annotation quality certification.",
+  "clips": [
+    {
+      "clip": "c01",
+      "source": "cvat_export/team_gold_candidate/day20_c01_candidate.xml",
+      "sha256": "3c60379c63bcd1615a02bb7e44fef331321a6ec3166b8e01f8da31d8ec0a5851",
+      "task_id": 49,
+      "test_result": "ket_qua/cvat_roundtrip_c01_final.json",
+      "issues": []
+    },
+    {
+      "clip": "c02",
+      "source": "cvat_export/working/day20_c02_working.xml",
+      "sha256": "4db9ed46488044d1047c5be7f14ca7c070079ed33d28b0b695759200b2097cbc",
+      "task_id": 52,
+      "test_result": "ket_qua/cvat_roundtrip_c02_occlusion_final.json",
+      "issues": []
+    },
+    {
+      "clip": "c03",
+      "source": "cvat_export/team_gold_candidate/day20_c03_candidate.xml",
+      "sha256": "a4d3218d34bdaab88a123f88dd37433d5ba47df60846723760fd0e5fc213ffab",
+      "task_id": 36,
+      "test_result": "ket_qua/cvat_roundtrip.json",
+      "issues": []
+    },
+    {
+      "clip": "c04",
+      "source": "cvat_export/working/day20_c04_working.xml",
+      "sha256": "f351563ceed9cbcf164ccc6e44fabd56353465909eddbcbf520c3636f4cba560",
+      "task_id": 43,
+      "test_result": "ket_qua/cvat_roundtrip_remaining.json",
+      "issues": []
+    },
+    {
+      "clip": "c05",
+      "source": "cvat_export/working/day20_c05_working.xml",
+      "sha256": "9654081f955d91b6b15d9adad5fe1c508a09da3c677c2f18a40678846d9d837f",
+      "task_id": 44,
+      "test_result": "ket_qua/cvat_roundtrip_remaining.json",
+      "issues": []
+    },
+    {
+      "clip": "c06",
+      "source": "cvat_export/working/day20_c06_working.xml",
+      "sha256": "584b3c1e4117b2ef11f14432079bc36938620f4602a2a1af193ab8c70773335e",
+      "task_id": 41,
+      "test_result": "ket_qua/cvat_roundtrip_c06_retry.json",
+      "issues": []
+    },
+    {
+      "clip": "c07",
+      "source": "cvat_export/working/day20_c07_working.xml",
+      "sha256": "f5e3680333595d4161afacb0179d7763dc8ce40ae53ef2fbab6bcc6d8767bd23",
+      "task_id": 45,
+      "test_result": "ket_qua/cvat_roundtrip_remaining.json",
+      "issues": []
+    },
+    {
+      "clip": "c08",
+      "source": "cvat_export/working/day20_c08_working.xml",
+      "sha256": "b2286682a14136c5e9c3fdbfa0debeb82b8a6b17e93fbde37a3f295635d52f2d",
+      "task_id": 37,
+      "test_result": "ket_qua/cvat_roundtrip.json",
+      "issues": []
+    },
+    {
+      "clip": "c09",
+      "source": "cvat_export/working/day20_c09_working.xml",
+      "sha256": "0bb83b1ae0dd16ea93168922f11a9a067b4a9f642ffc81228480a664ee84340f",
+      "task_id": 50,
+      "test_result": "ket_qua/cvat_roundtrip_c09_lane_final.json",
+      "issues": []
+    },
+    {
+      "clip": "c10",
+      "source": "cvat_export/working/day20_c10_working.xml",
+      "sha256": "3c86d6a488fa4b96834d924f7f4617feda78f124a7d512b1072d235c3104c057",
+      "task_id": 39,
+      "test_result": "ket_qua/cvat_roundtrip_c10_retry.json",
+      "issues": []
+    }
+  ]
+}

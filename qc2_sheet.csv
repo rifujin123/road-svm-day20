@@ -97,3 +97,4 @@ qc,c02,16,2,lane,lamtrunghieu03,QCV-23,,pass,"day20_c02_016.jpg, day20_c02_017.j
 qc,c06,11,2,lane,lamtrunghieu03,QCV-23,,pass,"day20_c06_011.jpg, day20_c06_012.jpg | draft/day20_c06_draft.xml",Nét dịch 91 px khi xe quay đổi hướng. Nét ở frame 11 vẫn bám vạch đứt.
 qc,c04|c05|c07|c08,,,lane|drivable,lamtrunghieu03,QCV-23,,pass,measure.py qc trên draft/,"Ứng viên lệch 11–60 px là bước nội suy đều giữa hai keyframe cách 5 frame, khớp chuyển động xe. Không thấy nhảy đơn lẻ."
 qc,c01|c02|c03|c04|c05|c06|c07|c08|c09|c10,,,,lamtrunghieu03,QCV-22,,pass,measure.py qc trên draft/ và v0/,"Không có lần đổi thuộc tính nào trong 10 XML, flicker = 0."
+reference,8 clip riêng,,,,AI hỗ trợ,,,see_snapshot,ket_qua/qc_tong_hop_116.csv,"116 nhãn-frame: 86 đạt trong phạm vi mẫu, 29 chờ và 1 đã sửa chờ rà; 8 clip, 18 track. Không suy tỷ lệ lỗi bộ dữ liệu; xem ket_qua/QC_TONG_HOP_116.md để đối chiếu phương pháp và hash."

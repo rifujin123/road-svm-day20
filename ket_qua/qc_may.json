@@ -1,0 +1,1566 @@
+{
+  "c01": {
+    "file": "cvat_export\\working\\day20_c01_working.xml",
+    "sha256": "819193a3ca3c2b4219fdf1e3bfe4ae1953e9f81a9a831482bd0cfc0ac110de7f",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 1,
+          "label": "drivable",
+          "jump_px": 13.522812966082972
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 2,
+          "label": "drivable",
+          "jump_px": 13.353993951045014
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 3,
+          "label": "drivable",
+          "jump_px": 12.646436144739077
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 4,
+          "label": "drivable",
+          "jump_px": 10.49822945577069
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 5,
+          "label": "drivable",
+          "jump_px": 10.731668627483575
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 8,
+          "label": "drivable",
+          "jump_px": 11.66464238868169
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 9,
+          "label": "drivable",
+          "jump_px": 11.706268276072606
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 10,
+          "label": "drivable",
+          "jump_px": 47.973646616229225
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 13,
+          "label": "drivable",
+          "jump_px": 10.478006774867422
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 14,
+          "label": "drivable",
+          "jump_px": 23.228723659785643
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 15,
+          "label": "drivable",
+          "jump_px": 20.511601927113915
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 16,
+          "label": "drivable",
+          "jump_px": 65.15436334985493
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 17,
+          "label": "drivable",
+          "jump_px": 11.935149463363716
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 18,
+          "label": "drivable",
+          "jump_px": 11.513209062782632
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 19,
+          "label": "drivable",
+          "jump_px": 10.942255755201527
+        }
+      ]
+    }
+  },
+  "c02": {
+    "file": "cvat_export\\working\\day20_c02_working.xml",
+    "sha256": "4db9ed46488044d1047c5be7f14ca7c070079ed33d28b0b695759200b2097cbc",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 1,
+          "label": "drivable",
+          "jump_px": 24.508223383135235
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 2,
+          "label": "drivable",
+          "jump_px": 22.215544471822692
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 3,
+          "label": "drivable",
+          "jump_px": 19.606178378067817
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 4,
+          "label": "drivable",
+          "jump_px": 11.924546036970424
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 5,
+          "label": "drivable",
+          "jump_px": 34.431964425275666
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 6,
+          "label": "drivable",
+          "jump_px": 10.671709224704564
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 7,
+          "label": "drivable",
+          "jump_px": 10.747483680070147
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 8,
+          "label": "drivable",
+          "jump_px": 10.762884161917246
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 9,
+          "label": "drivable",
+          "jump_px": 10.694922254133344
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 10,
+          "label": "drivable",
+          "jump_px": 21.69299399081
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 11,
+          "label": "drivable",
+          "jump_px": 23.74418182314141
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 12,
+          "label": "drivable",
+          "jump_px": 24.06738781697874
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 13,
+          "label": "drivable",
+          "jump_px": 21.776345854885854
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 14,
+          "label": "drivable",
+          "jump_px": 40.6676294351194
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 15,
+          "label": "drivable",
+          "jump_px": 377.2
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 16,
+          "label": "drivable",
+          "jump_px": 56.73725566507888
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 17,
+          "label": "drivable",
+          "jump_px": 65.02855813111424
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 18,
+          "label": "drivable",
+          "jump_px": 41.2324385608492
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 19,
+          "label": "drivable",
+          "jump_px": 376.60107541004186
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 32.39982716003276
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 11.237882362794117
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 16,
+          "label": "lane",
+          "jump_px": 43.629347920866316
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 20.08438448148214
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 16,
+          "label": "lane",
+          "jump_px": 26.59348228419883
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 17,
+          "label": "lane",
+          "jump_px": 32.49063865177176
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 18,
+          "label": "lane",
+          "jump_px": 39.43255507825984
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 19,
+          "label": "lane",
+          "jump_px": 43.88879127977893
+        }
+      ]
+    }
+  },
+  "c03": {
+    "file": "cvat_export\\working\\day20_c03_working.xml",
+    "sha256": "cace2c8ad7b2e5c2a60208fa42f79c1d1f19a99dbbe2851d1aeb00227a3e72c4",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 6,
+          "label": "drivable",
+          "jump_px": 14.159824380205508
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 7,
+          "label": "drivable",
+          "jump_px": 14.526088088686098
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 8,
+          "label": "drivable",
+          "jump_px": 14.896058954984381
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 9,
+          "label": "drivable",
+          "jump_px": 15.267240651746405
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 10,
+          "label": "drivable",
+          "jump_px": 15.636727451543662
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 1,
+          "label": "crosswalk",
+          "jump_px": 11.039593937997601
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 2,
+          "label": "crosswalk",
+          "jump_px": 11.395840837462535
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 3,
+          "label": "crosswalk",
+          "jump_px": 36.87628820561521
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 4,
+          "label": "crosswalk",
+          "jump_px": 39.89687154049951
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 5,
+          "label": "crosswalk",
+          "jump_px": 39.53393496889314
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 6,
+          "label": "crosswalk",
+          "jump_px": 35.14052198266935
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 7,
+          "label": "crosswalk",
+          "jump_px": 35.29254060292369
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 8,
+          "label": "crosswalk",
+          "jump_px": 35.18760073053762
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 9,
+          "label": "crosswalk",
+          "jump_px": 34.87001103552191
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 10,
+          "label": "crosswalk",
+          "jump_px": 34.378613588921255
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 11,
+          "label": "crosswalk",
+          "jump_px": 27.67021265873061
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 12,
+          "label": "crosswalk",
+          "jump_px": 45.94203858995798
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 1,
+          "label": "lane",
+          "jump_px": 20.940391591371924
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 2,
+          "label": "lane",
+          "jump_px": 20.940391591371924
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 30.175965601783123
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 30.168785192645785
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 30.175965601783123
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 64.38167441127949
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 39.21734310225516
+        }
+      ]
+    }
+  },
+  "c04": {
+    "file": "cvat_export\\working\\day20_c04_working.xml",
+    "sha256": "f351563ceed9cbcf164ccc6e44fabd56353465909eddbcbf520c3636f4cba560",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 16,
+          "label": "drivable",
+          "jump_px": 16.0
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 17,
+          "label": "drivable",
+          "jump_px": 16.0
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 18,
+          "label": "drivable",
+          "jump_px": 16.0
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 19,
+          "label": "drivable",
+          "jump_px": 16.0
+        }
+      ]
+    }
+  },
+  "c05": {
+    "file": "cvat_export\\working\\day20_c05_working.xml",
+    "sha256": "9654081f955d91b6b15d9adad5fe1c508a09da3c677c2f18a40678846d9d837f",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 16.97056274847714
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 16.97056274847714
+        }
+      ]
+    }
+  },
+  "c06": {
+    "file": "cvat_export\\working\\day20_c06_working.xml",
+    "sha256": "584b3c1e4117b2ef11f14432079bc36938620f4602a2a1af193ab8c70773335e",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 11,
+          "label": "drivable",
+          "jump_px": 11.27403141785776
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 12,
+          "label": "drivable",
+          "jump_px": 10.797459748987613
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 13,
+          "label": "drivable",
+          "jump_px": 10.369636651038217
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 16,
+          "label": "drivable",
+          "jump_px": 16.70889922594935
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 17,
+          "label": "drivable",
+          "jump_px": 16.387247186411003
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 18,
+          "label": "drivable",
+          "jump_px": 16.115261360861464
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 19,
+          "label": "drivable",
+          "jump_px": 15.883101917366691
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 1,
+          "label": "lane",
+          "jump_px": 53.220296880043804
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 2,
+          "label": "lane",
+          "jump_px": 53.220296880043826
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 53.22029688004375
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 53.220296880043826
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 53.220296880043804
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 40.06045431594605
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 40.06045431594605
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 40.060454315946004
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 40.06045431594605
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 40.06045431594605
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 48.332183894378275
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 12,
+          "label": "lane",
+          "jump_px": 48.33218389437828
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 13,
+          "label": "lane",
+          "jump_px": 48.3321838943783
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 48.33218389437831
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 48.332183894378275
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 16,
+          "label": "lane",
+          "jump_px": 26.844459391092233
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 17,
+          "label": "lane",
+          "jump_px": 26.844459391092233
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 18,
+          "label": "lane",
+          "jump_px": 26.844459391092233
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 19,
+          "label": "lane",
+          "jump_px": 26.844459391092233
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 1,
+          "label": "lane",
+          "jump_px": 82.11625904776722
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 2,
+          "label": "lane",
+          "jump_px": 82.11625904776714
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 82.11625904776713
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 82.11625904776706
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 82.11625904776722
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 54.611720353784904
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 54.6117203537848
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 54.611720353784904
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 54.6117203537848
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 54.611720353784904
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 90.80352416068449
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 12,
+          "label": "lane",
+          "jump_px": 90.80352416068433
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 13,
+          "label": "lane",
+          "jump_px": 90.80352416068449
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 90.80352416068438
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 90.80352416068445
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 16,
+          "label": "lane",
+          "jump_px": 43.104524124504614
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 17,
+          "label": "lane",
+          "jump_px": 43.104524124504614
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 18,
+          "label": "lane",
+          "jump_px": 36.9120576505835
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 19,
+          "label": "lane",
+          "jump_px": 36.9120576505835
+        }
+      ]
+    }
+  },
+  "c07": {
+    "file": "cvat_export\\working\\day20_c07_working.xml",
+    "sha256": "f5e3680333595d4161afacb0179d7763dc8ce40ae53ef2fbab6bcc6d8767bd23",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 0,
+          "frame": 5,
+          "label": "drivable",
+          "jump_px": 20.025999298848923
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 1,
+          "label": "lane",
+          "jump_px": 10.966553697493136
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 2,
+          "label": "lane",
+          "jump_px": 10.97120321569151
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 10.966553697493136
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 10.97120321569151
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 120.51344323352478
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 50.27643583230619
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 50.27643583230619
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 50.27643583230609
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 50.27643583230621
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 50.27643583230617
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 20.068881383873872
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 12,
+          "label": "lane",
+          "jump_px": 20.06888138387392
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 13,
+          "label": "lane",
+          "jump_px": 20.068881383873872
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 20.06888138387392
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 20.068881383873872
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 57.0087712549569
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 57.0087712549569
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 57.0087712549569
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 57.0087712549569
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 57.0087712549569
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 19.31320791582797
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 12,
+          "label": "lane",
+          "jump_px": 19.31320791582791
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 13,
+          "label": "lane",
+          "jump_px": 19.313207915828066
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 19.31320791582791
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 2,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 19.31320791582797
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 16.799999999999955
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 16.799999999999955
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 16.800000000000182
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 16.799999999999955
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 16.799999999999955
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 18.39673884143599
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 12,
+          "label": "lane",
+          "jump_px": 18.396738841436015
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 13,
+          "label": "lane",
+          "jump_px": 18.39673884143599
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 18.396738841436015
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 18.39673884143599
+        }
+      ]
+    }
+  },
+  "c08": {
+    "file": "cvat_export\\working\\day20_c08_working.xml",
+    "sha256": "b2286682a14136c5e9c3fdbfa0debeb82b8a6b17e93fbde37a3f295635d52f2d",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 6,
+          "label": "drivable",
+          "jump_px": 15.169438373319736
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 7,
+          "label": "drivable",
+          "jump_px": 15.658369005150549
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 8,
+          "label": "drivable",
+          "jump_px": 15.6078541078576
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 9,
+          "label": "drivable",
+          "jump_px": 15.58900245030027
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 10,
+          "label": "drivable",
+          "jump_px": 15.554224572371766
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 11,
+          "label": "drivable",
+          "jump_px": 14.5
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 12,
+          "label": "drivable",
+          "jump_px": 14.5
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 13,
+          "label": "drivable",
+          "jump_px": 14.5
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 1,
+          "frame": 14,
+          "label": "drivable",
+          "jump_px": 14.5
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 1,
+          "label": "lane",
+          "jump_px": 47.56216984116683
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 2,
+          "label": "lane",
+          "jump_px": 47.56216984116683
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 47.56216984116686
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 47.56216984116683
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 47.56216984116683
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 60.53891310553899
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 60.53891310553899
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 60.53891310553898
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 60.53891310553899
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 3,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 60.53891310553899
+        }
+      ]
+    }
+  },
+  "c09": {
+    "file": "cvat_export\\working\\day20_c09_working.xml",
+    "sha256": "0bb83b1ae0dd16ea93168922f11a9a067b4a9f642ffc81228480a664ee84340f",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": [
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 1,
+          "label": "lane",
+          "jump_px": 67.67557092481742
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 225.6077135206153
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 38.457906859318264
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 5,
+          "label": "lane",
+          "jump_px": 64.48935571084574
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 6,
+          "label": "lane",
+          "jump_px": 118.02216274920578
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 203.77945553956118
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 52.596494179745434
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 110.00699295953869
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 12,
+          "label": "lane",
+          "jump_px": 49.67874797134084
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 13,
+          "label": "lane",
+          "jump_px": 110.51200703995924
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 200.8303186772356
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 15,
+          "label": "lane",
+          "jump_px": 40.22184605410348
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 16,
+          "label": "lane",
+          "jump_px": 93.29595060880185
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 17,
+          "label": "lane",
+          "jump_px": 58.67110021126245
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 8,
+          "frame": 19,
+          "label": "lane",
+          "jump_px": 207.10032592924622
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 3,
+          "label": "lane",
+          "jump_px": 17.029386365926403
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 4,
+          "label": "lane",
+          "jump_px": 17.029386365926403
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 7,
+          "label": "lane",
+          "jump_px": 11.045361017187261
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 8,
+          "label": "lane",
+          "jump_px": 18.069310999592652
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 9,
+          "label": "lane",
+          "jump_px": 18.069310999592652
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 10,
+          "label": "lane",
+          "jump_px": 11.180339887498949
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 11,
+          "label": "lane",
+          "jump_px": 11.180339887498949
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 14,
+          "label": "lane",
+          "jump_px": 23.345235059857504
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 17,
+          "label": "lane",
+          "jump_px": 11.853269591129697
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 18,
+          "label": "lane",
+          "jump_px": 11.853269591129697
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 9,
+          "frame": 19,
+          "label": "lane",
+          "jump_px": 12.083045973594572
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 10,
+          "frame": 2,
+          "label": "drivable",
+          "jump_px": 10.012492197250394
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 10,
+          "frame": 5,
+          "label": "drivable",
+          "jump_px": 11.0
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 11,
+          "frame": 12,
+          "label": "drivable",
+          "jump_px": 15.743092473569357
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 11,
+          "frame": 13,
+          "label": "drivable",
+          "jump_px": 15.215941371595111
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 11,
+          "frame": 14,
+          "label": "drivable",
+          "jump_px": 26.28462599109174
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 11,
+          "frame": 15,
+          "label": "drivable",
+          "jump_px": 10.28142899259363
+        },
+        {
+          "code": "QCV-23",
+          "track_id": 11,
+          "frame": 16,
+          "label": "drivable",
+          "jump_px": 10.823337396718225
+        }
+      ]
+    }
+  },
+  "c10": {
+    "file": "cvat_export\\working\\day20_c10_working.xml",
+    "sha256": "3c86d6a488fa4b96834d924f7f4617feda78f124a7d512b1072d235c3104c057",
+    "qc": {
+      "flicker_count": 0,
+      "flicker_confirmed": 0,
+      "transitions_pending": 0,
+      "reversal_transitions": 0,
+      "attribute_transitions": [],
+      "geometry_jump_candidates": []
+    }
+  }
+}

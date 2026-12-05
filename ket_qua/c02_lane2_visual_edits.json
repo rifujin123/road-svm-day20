@@ -1,0 +1,45 @@
+{
+  "file": "cvat_export\\working\\day20_c02_working.xml",
+  "track_id": 2,
+  "before_sha256": "914e5f29f985e237c49f65ac0fbd61a06af3f1cd08de34cb3813cff2c5c9df1d",
+  "after_sha256": "5e4e21c23a209466812f01462ae3efd0c857cdd64eb79531e433435baa3d6cf4",
+  "method": "Đối chiếu ảnh gốc, bám tim vệt sơn nhìn thấy. Các frame 14–19 là keyframe; giữ occluded theo bản trước tại thời điểm sửa. Vạch còn thấy ở frame 19.",
+  "changes": [
+    {
+      "frame": 14,
+      "before_points": "902.00,688.00;836.10,642.80;762.00,587.00",
+      "after_points": "848.13,653.94;889.64,669.65",
+      "note": "N?t s?n nh?n th?y ???c; occluded ???c gi? nguy?n."
+    },
+    {
+      "frame": 15,
+      "before_points": "908.00,687.00;849.00,662.00;773.00,588.00",
+      "after_points": "867.61,658.83;908.61,674.75",
+      "note": "N?t s?n nh?n th?y ???c; occluded ???c gi? nguy?n."
+    },
+    {
+      "frame": 16,
+      "before_points": "943.80,685.00;874.40,658.00;810.30,624.20",
+      "after_points": "886.58,663.42;934.04,682.53",
+      "note": "N?t s?n nh?n th?y ???c; occluded ???c gi? nguy?n."
+    },
+    {
+      "frame": 17,
+      "before_points": "980.90,697.80;895.80,660.80;849.00,638.80",
+      "after_points": "909.63,670.81;965.08,692.13",
+      "note": "N?t s?n nh?n th?y ???c; occluded ???c gi? nguy?n."
+    },
+    {
+      "frame": 18,
+      "before_points": "1010.45,703.90;919.40,667.90;836.50,612.40",
+      "after_points": "935.92,678.98;1002.28,705.21",
+      "note": "N?t s?n nh?n th?y ???c; occluded ???c gi? nguy?n."
+    },
+    {
+      "frame": 19,
+      "before_points": "1040.00,710.00;943.00,675.00;824.00,586.00",
+      "after_points": "969.92,690.75;1043.76,719.55",
+      "note": "N?t s?n nh?n th?y ???c; occluded ???c gi? nguy?n."
+    }
+  ]
+}

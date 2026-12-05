@@ -2,6 +2,8 @@
 
 **Phụ trách theo phân công:** `quangts2531`. **Trạng thái:** bản v0 để nhóm rà soát. Bộ dữ liệu đang dùng gồm 10 clip × 20 JPG. Hai clip overlap theo `sources.csv` là `c01` (giao lộ đêm có đèn) và `c03` (giao lộ ban ngày, vạch mờ và xe máy che vùng vạch).
 
+**Lý do chọn 5 lớp:** `lane` và `drivable` thể hiện biên không gian xe chạy; `traffic_light` và `traffic_sign` thể hiện tín hiệu điều khiển giao thông; `crosswalk` thể hiện vùng qua đường thường bị phương tiện che. Năm lớp này xuất hiện hoặc cần đánh giá trong các cảnh đã chọn và phù hợp phạm vi phần tử đường của lab.
+
 | Lớp | Hình và thuộc tính | Quy tắc vẽ |
 | --- | --- | --- |
 | `lane` | Polyline, `style`, `color` | Bám tim vệt sơn phân làn. Giữ chung ID cho các đoạn đứt của cùng vạch và giữ thứ tự điểm từ gần tới xa. |

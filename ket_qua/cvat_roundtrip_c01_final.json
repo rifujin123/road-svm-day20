@@ -1,0 +1,9 @@
+[
+  {
+    "clip": "c01",
+    "source": "cvat_export/team_gold_candidate/day20_c01_candidate.xml",
+    "test_task": 49,
+    "tracks": 6,
+    "issues": []
+  }
+]

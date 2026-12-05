@@ -1,0 +1,3394 @@
+{
+  "c01_v0_ann1_ann2": {
+    "micro": {
+      "tp": 73,
+      "fp": 13,
+      "fn": 26,
+      "precision": 0.8488372093023255,
+      "recall": 0.7373737373737373,
+      "f1": 0.7891891891891892
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_light": {
+        "tp": 33,
+        "fp": 13,
+        "fn": 11,
+        "precision": 0.717391304347826,
+        "recall": 0.75,
+        "f1": 0.7333333333333333
+      },
+      "traffic_sign": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "mean_lane_distance_px": null,
+    "lane_pairs": 0,
+    "kappa": {
+      "traffic_light.color": {
+        "kappa": 1.0,
+        "n_pairs": 33,
+        "missing": 0
+      },
+      "traffic_sign.group": {
+        "kappa": null,
+        "n_pairs": 20,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          4
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          4
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c01_ann1.xml": "819193a3ca3c2b4219fdf1e3bfe4ae1953e9f81a9a831482bd0cfc0ac110de7f",
+      "cvat_export\\v0\\day20_c01_ann2.xml": "3e85a20c7924f8b75514986286c2c3319321fafe3e2071d5b44687c9ad2e6fdf"
+    }
+  },
+  "c01_v0_ann1_ann3": {
+    "micro": {
+      "tp": 83,
+      "fp": 3,
+      "fn": 3,
+      "precision": 0.9651162790697675,
+      "recall": 0.9651162790697675,
+      "f1": 0.9651162790697675
+    },
+    "by_class": {
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_light": {
+        "tp": 43,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.9347826086956522,
+        "recall": 0.9347826086956522,
+        "f1": 0.9347826086956522
+      },
+      "traffic_sign": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "mean_lane_distance_px": null,
+    "lane_pairs": 0,
+    "kappa": {
+      "traffic_light.color": {
+        "kappa": 1.0,
+        "n_pairs": 43,
+        "missing": 0
+      },
+      "traffic_sign.group": {
+        "kappa": null,
+        "n_pairs": 20,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 7,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "traffic_light",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c01_ann1.xml": "819193a3ca3c2b4219fdf1e3bfe4ae1953e9f81a9a831482bd0cfc0ac110de7f",
+      "cvat_export\\v0\\day20_c01_ann3.xml": "ccdcf51c0788471570d9d78212cb1fd07acb8a8a73c7612649139c74d94246ad"
+    }
+  },
+  "c01_v0_ann2_ann3": {
+    "micro": {
+      "tp": 57,
+      "fp": 42,
+      "fn": 29,
+      "precision": 0.5757575757575758,
+      "recall": 0.6627906976744186,
+      "f1": 0.6162162162162163
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 0,
+        "fp": 15,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_light": {
+        "tp": 17,
+        "fp": 27,
+        "fn": 29,
+        "precision": 0.38636363636363635,
+        "recall": 0.3695652173913043,
+        "f1": 0.37777777777777777
+      },
+      "traffic_sign": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "mean_lane_distance_px": null,
+    "lane_pairs": 0,
+    "kappa": {
+      "traffic_light.color": {
+        "kappa": 1.0,
+        "n_pairs": 17,
+        "missing": 0
+      },
+      "traffic_sign.group": {
+        "kappa": null,
+        "n_pairs": 20,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 0,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 7,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 8,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 9,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          4
+        ],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 14,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 15,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 16,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 16,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 17,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 18,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 19,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          1
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\v0\\day20_c01_ann2.xml": "3e85a20c7924f8b75514986286c2c3319321fafe3e2071d5b44687c9ad2e6fdf",
+      "cvat_export\\v0\\day20_c01_ann3.xml": "ccdcf51c0788471570d9d78212cb1fd07acb8a8a73c7612649139c74d94246ad"
+    }
+  },
+  "c03_v0_ann1_ann2": {
+    "micro": {
+      "tp": 25,
+      "fp": 34,
+      "fn": 36,
+      "precision": 0.423728813559322,
+      "recall": 0.4098360655737705,
+      "f1": 0.4166666666666667
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 1,
+        "fp": 12,
+        "fn": 13,
+        "precision": 0.07692307692307693,
+        "recall": 0.07142857142857142,
+        "f1": 0.07407407407407407
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lane": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1": 0.4
+      },
+      "traffic_light": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 19,
+        "precision": 0.125,
+        "recall": 0.05,
+        "f1": 0.07142857142857142
+      },
+      "traffic_sign": {
+        "tp": 0,
+        "fp": 10,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      }
+    },
+    "mean_lane_distance_px": 3.8360129071575404,
+    "lane_pairs": 3,
+    "kappa": {
+      "lane.color": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "lane.style": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "traffic_light.color": {
+        "kappa": null,
+        "n_pairs": 1,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 0,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 0,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3,
+          4
+        ],
+        "unmatched_b": [
+          3,
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          3,
+          4
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 14,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 15,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 16,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 17,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 18,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 19,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c03_ann1.xml": "cace2c8ad7b2e5c2a60208fa42f79c1d1f19a99dbbe2851d1aeb00227a3e72c4",
+      "cvat_export\\v0\\day20_c03_ann2.xml": "d23a1fb89d3092352ee6e7553cf8d32357dde38d19a8556eecd31411fd5574fd"
+    }
+  },
+  "c03_v0_ann1_ann3": {
+    "micro": {
+      "tp": 55,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.9322033898305084,
+      "recall": 0.9322033898305084,
+      "f1": 0.9322033898305084
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lane": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_light": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_sign": {
+        "tp": 6,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      }
+    },
+    "mean_lane_distance_px": 5.4001247917767615e-15,
+    "lane_pairs": 8,
+    "kappa": {
+      "lane.color": {
+        "kappa": null,
+        "n_pairs": 8,
+        "missing": 0
+      },
+      "lane.style": {
+        "kappa": null,
+        "n_pairs": 8,
+        "missing": 0
+      },
+      "traffic_light.color": {
+        "kappa": null,
+        "n_pairs": 8,
+        "missing": 0
+      },
+      "traffic_sign.group": {
+        "kappa": null,
+        "n_pairs": 6,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 11,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c03_ann1.xml": "cace2c8ad7b2e5c2a60208fa42f79c1d1f19a99dbbe2851d1aeb00227a3e72c4",
+      "cvat_export\\v0\\day20_c03_ann3.xml": "3de372d3c154043db45c8471c5a8cc249dea612afbd5089fe61c1808c854f138"
+    }
+  },
+  "c03_v0_ann2_ann3": {
+    "micro": {
+      "tp": 25,
+      "fp": 36,
+      "fn": 34,
+      "precision": 0.4098360655737705,
+      "recall": 0.423728813559322,
+      "f1": 0.4166666666666667
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 1,
+        "fp": 13,
+        "fn": 12,
+        "precision": 0.07142857142857142,
+        "recall": 0.07692307692307693,
+        "f1": 0.07407407407407407
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lane": {
+        "tp": 3,
+        "fp": 4,
+        "fn": 5,
+        "precision": 0.42857142857142855,
+        "recall": 0.375,
+        "f1": 0.4
+      },
+      "traffic_light": {
+        "tp": 1,
+        "fp": 19,
+        "fn": 7,
+        "precision": 0.05,
+        "recall": 0.125,
+        "f1": 0.07142857142857142
+      },
+      "traffic_sign": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "mean_lane_distance_px": 3.8360129071575404,
+    "lane_pairs": 3,
+    "kappa": {
+      "lane.color": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "lane.style": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "traffic_light.color": {
+        "kappa": null,
+        "n_pairs": 1,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 0,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 0,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3,
+          4
+        ],
+        "unmatched_b": [
+          3,
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3,
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "lane",
+        "unmatched_a": [],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 10,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 11,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 12,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 14,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 15,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 16,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 17,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 18,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "traffic_light",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 19,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\v0\\day20_c03_ann2.xml": "d23a1fb89d3092352ee6e7553cf8d32357dde38d19a8556eecd31411fd5574fd",
+      "cvat_export\\v0\\day20_c03_ann3.xml": "3de372d3c154043db45c8471c5a8cc249dea612afbd5089fe61c1808c854f138"
+    }
+  },
+  "c01_official_ann1_ann2_v0": {
+    "micro": {
+      "tp": 73,
+      "fp": 13,
+      "fn": 26,
+      "precision": 0.8488372093023255,
+      "recall": 0.7373737373737373,
+      "f1": 0.7891891891891892
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_light": {
+        "tp": 33,
+        "fp": 13,
+        "fn": 11,
+        "precision": 0.717391304347826,
+        "recall": 0.75,
+        "f1": 0.7333333333333333
+      },
+      "traffic_sign": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "mean_lane_distance_px": null,
+    "lane_pairs": 0,
+    "kappa": {
+      "traffic_light.color": {
+        "kappa": 1.0,
+        "n_pairs": 33,
+        "missing": 0
+      },
+      "traffic_sign.group": {
+        "kappa": null,
+        "n_pairs": 20,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          4
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          4
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c01_ann1.xml": "819193a3ca3c2b4219fdf1e3bfe4ae1953e9f81a9a831482bd0cfc0ac110de7f",
+      "cvat_export\\v0\\day20_c01_ann2.xml": "3e85a20c7924f8b75514986286c2c3319321fafe3e2071d5b44687c9ad2e6fdf"
+    }
+  },
+  "c01_official_ann1_ann2_v1": {
+    "micro": {
+      "tp": 74,
+      "fp": 12,
+      "fn": 26,
+      "precision": 0.8604651162790697,
+      "recall": 0.74,
+      "f1": 0.7956989247311828
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "traffic_light": {
+        "tp": 34,
+        "fp": 12,
+        "fn": 11,
+        "precision": 0.7391304347826086,
+        "recall": 0.7555555555555555,
+        "f1": 0.7472527472527473
+      },
+      "traffic_sign": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "mean_lane_distance_px": null,
+    "lane_pairs": 0,
+    "kappa": {
+      "traffic_light.color": {
+        "kappa": 1.0,
+        "n_pairs": 34,
+        "missing": 0
+      },
+      "traffic_sign.group": {
+        "kappa": null,
+        "n_pairs": 20,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          4
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2,
+          3
+        ],
+        "unmatched_b": [
+          2,
+          4
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "traffic_light",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c01_ann1.xml": "819193a3ca3c2b4219fdf1e3bfe4ae1953e9f81a9a831482bd0cfc0ac110de7f",
+      "cvat_export\\v1\\day20_c01_ann2.xml": "d2bc30796c491eae1609f8f6c0e90b4da7649c49205b274f96bb8235dbb7c9d0"
+    }
+  },
+  "c03_official_ann1_ann2_v0": {
+    "micro": {
+      "tp": 25,
+      "fp": 34,
+      "fn": 36,
+      "precision": 0.423728813559322,
+      "recall": 0.4098360655737705,
+      "f1": 0.4166666666666667
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 1,
+        "fp": 12,
+        "fn": 13,
+        "precision": 0.07692307692307693,
+        "recall": 0.07142857142857142,
+        "f1": 0.07407407407407407
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lane": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1": 0.4
+      },
+      "traffic_light": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 19,
+        "precision": 0.125,
+        "recall": 0.05,
+        "f1": 0.07142857142857142
+      },
+      "traffic_sign": {
+        "tp": 0,
+        "fp": 10,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      }
+    },
+    "mean_lane_distance_px": 3.8360129071575404,
+    "lane_pairs": 3,
+    "kappa": {
+      "lane.color": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "lane.style": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "traffic_light.color": {
+        "kappa": null,
+        "n_pairs": 1,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 0,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 0,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3,
+          4
+        ],
+        "unmatched_b": [
+          3,
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          3,
+          4
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 11,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 13,
+        "label": "crosswalk",
+        "unmatched_a": [],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 14,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 15,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 16,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 17,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 18,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 19,
+        "label": "traffic_light",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": []
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c03_ann1.xml": "cace2c8ad7b2e5c2a60208fa42f79c1d1f19a99dbbe2851d1aeb00227a3e72c4",
+      "cvat_export\\v0\\day20_c03_ann2.xml": "d23a1fb89d3092352ee6e7553cf8d32357dde38d19a8556eecd31411fd5574fd"
+    }
+  },
+  "c03_official_ann1_ann2_v1": {
+    "micro": {
+      "tp": 26,
+      "fp": 33,
+      "fn": 42,
+      "precision": 0.4406779661016949,
+      "recall": 0.38235294117647056,
+      "f1": 0.4094488188976378
+    },
+    "by_class": {
+      "crosswalk": {
+        "tp": 1,
+        "fp": 12,
+        "fn": 12,
+        "precision": 0.07692307692307693,
+        "recall": 0.07692307692307693,
+        "f1": 0.07692307692307693
+      },
+      "drivable": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lane": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1": 0.4
+      },
+      "traffic_light": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 6,
+        "precision": 0.25,
+        "recall": 0.25,
+        "f1": 0.25
+      },
+      "traffic_sign": {
+        "tp": 0,
+        "fp": 10,
+        "fn": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "mean_lane_distance_px": 3.8360129071575404,
+    "lane_pairs": 3,
+    "kappa": {
+      "lane.color": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "lane.style": {
+        "kappa": null,
+        "n_pairs": 3,
+        "missing": 0
+      },
+      "traffic_light.color": {
+        "kappa": null,
+        "n_pairs": 2,
+        "missing": 0
+      }
+    },
+    "id_switch_count": 0,
+    "id_switches": [],
+    "disagreements": [
+      {
+        "frame": 0,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 0,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 0,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "traffic_light",
+        "unmatched_a": [
+          4
+        ],
+        "unmatched_b": [
+          3
+        ]
+      },
+      {
+        "frame": 1,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 2,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 3,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 4,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_light",
+        "unmatched_a": [
+          3
+        ],
+        "unmatched_b": [
+          4
+        ]
+      },
+      {
+        "frame": 5,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": [
+          2
+        ]
+      },
+      {
+        "frame": 6,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 7,
+        "label": "lane",
+        "unmatched_a": [
+          2
+        ],
+        "unmatched_b": []
+      },
+      {
+        "frame": 7,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 8,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "traffic_sign",
+        "unmatched_a": [],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "crosswalk",
+        "unmatched_a": [
+          1
+        ],
+        "unmatched_b": [
+          1
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 16,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 17,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 18,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      },
+      {
+        "frame": 19,
+        "label": "traffic_sign",
+        "unmatched_a": [
+          5
+        ],
+        "unmatched_b": [
+          5
+        ]
+      }
+    ],
+    "inputs": {
+      "cvat_export\\official\\day20_c03_ann1.xml": "cace2c8ad7b2e5c2a60208fa42f79c1d1f19a99dbbe2851d1aeb00227a3e72c4",
+      "cvat_export\\v1\\day20_c03_ann2.xml": "fd3facc5bebbb91583baad9d2eced4bfbbb8d55735e63d0eeacd860269f9181d"
+    }
+  }
+}

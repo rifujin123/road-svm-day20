@@ -1,0 +1,79 @@
+[
+  {
+    "clip": "c10",
+    "track": 1,
+    "frame": 7,
+    "before": "<box frame=\"7\" outside=\"0\" occluded=\"0\" keyframe=\"0\" z_order=\"0\" xtl=\"716.0\" ytl=\"389.6\" xbr=\"744.6\" ybr=\"418.4\" rotation=\"0\">",
+    "after": "<box frame=\"7\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"705\" ytl=\"396\" xbr=\"731\" ybr=\"423\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 1,
+    "frame": 8,
+    "before": "<box frame=\"8\" outside=\"0\" occluded=\"0\" keyframe=\"0\" z_order=\"0\" xtl=\"733.0\" ytl=\"376.4\" xbr=\"765.4\" ybr=\"407.6\" rotation=\"0\">",
+    "after": "<box frame=\"8\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"719\" ytl=\"385\" xbr=\"750\" ybr=\"414\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 1,
+    "frame": 9,
+    "before": "<box frame=\"9\" outside=\"0\" occluded=\"0\" keyframe=\"0\" z_order=\"0\" xtl=\"750.0\" ytl=\"363.2\" xbr=\"786.2\" ybr=\"396.8\" rotation=\"0\">",
+    "after": "<box frame=\"9\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"741\" ytl=\"368\" xbr=\"777\" ybr=\"401\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 1,
+    "frame": 12,
+    "before": "<box frame=\"12\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"830\" ytl=\"304\" xbr=\"887\" ybr=\"356\" rotation=\"0\">",
+    "after": "<box frame=\"12\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"841\" ytl=\"293\" xbr=\"892\" ybr=\"343\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 1,
+    "frame": 13,
+    "before": "<box frame=\"13\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"893\" ytl=\"263\" xbr=\"955\" ybr=\"321\" rotation=\"0\">",
+    "after": "<box frame=\"13\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"897\" ytl=\"247\" xbr=\"963\" ybr=\"307\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 2,
+    "frame": 7,
+    "before": "<box frame=\"7\" outside=\"0\" occluded=\"0\" keyframe=\"0\" z_order=\"0\" xtl=\"716.0\" ytl=\"421.8\" xbr=\"744.4\" ybr=\"450.6\" rotation=\"0\">",
+    "after": "<box frame=\"7\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"708\" ytl=\"428\" xbr=\"734\" ybr=\"451\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 2,
+    "frame": 8,
+    "before": "<box frame=\"8\" outside=\"0\" occluded=\"0\" keyframe=\"0\" z_order=\"0\" xtl=\"734.0\" ytl=\"412.2\" xbr=\"764.6\" ybr=\"443.4\" rotation=\"0\">",
+    "after": "<box frame=\"8\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"724\" ytl=\"417\" xbr=\"752\" ybr=\"447\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 2,
+    "frame": 9,
+    "before": "<box frame=\"9\" outside=\"0\" occluded=\"0\" keyframe=\"0\" z_order=\"0\" xtl=\"752.0\" ytl=\"402.6\" xbr=\"784.8\" ybr=\"436.2\" rotation=\"0\">",
+    "after": "<box frame=\"9\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"745\" ytl=\"407\" xbr=\"773\" ybr=\"438\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 2,
+    "frame": 12,
+    "before": "<box frame=\"12\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"836\" ytl=\"364\" xbr=\"889\" ybr=\"417\" rotation=\"0\">",
+    "after": "<box frame=\"12\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"846\" ytl=\"351\" xbr=\"895\" ybr=\"395\" rotation=\"0\">"
+  },
+  {
+    "clip": "c10",
+    "track": 2,
+    "frame": 13,
+    "before": "<box frame=\"13\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"898\" ytl=\"331\" xbr=\"959\" ybr=\"393\" rotation=\"0\">",
+    "after": "<box frame=\"13\" outside=\"0\" occluded=\"0\" keyframe=\"1\" z_order=\"0\" xtl=\"905\" ytl=\"317\" xbr=\"967\" ybr=\"370\" rotation=\"0\">"
+  },
+  {
+    "clip": "c08",
+    "track": 6,
+    "frame": 14,
+    "before": "<box frame=\"14\" keyframe=\"0\" outside=\"0\" occluded=\"0\" xtl=\"888.87\" ytl=\"267.72\" xbr=\"990.05\" ybr=\"364.10\" z_order=\"0\">",
+    "after": "<box frame=\"14\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"869\" ytl=\"286\" xbr=\"958\" ybr=\"373\" z_order=\"0\">"
+  }
+]

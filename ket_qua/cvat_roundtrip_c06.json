@@ -1,0 +1,11 @@
+[
+  {
+    "clip": "c06",
+    "source": "cvat_export/working/day20_c06_working.xml",
+    "test_task": 40,
+    "tracks": 8,
+    "issues": [
+      "lane track 2 frame 14: geometry differs >1px"
+    ]
+  }
+]

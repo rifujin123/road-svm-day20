@@ -1,0 +1,20 @@
+{
+  "file": "cvat_export\\working\\day20_c02_working.xml",
+  "track_id": 2,
+  "before_sha256": "5e4e21c23a209466812f01462ae3efd0c857cdd64eb79531e433435baa3d6cf4",
+  "after_sha256": "4db9ed46488044d1047c5be7f14ca7c070079ed33d28b0b695759200b2097cbc",
+  "changes": [
+    {
+      "frame": 18,
+      "before_occluded": 1,
+      "after_occluded": 0,
+      "reason": "Vạch nhìn thấy; xe buýt đã rời vùng vạch. Frame 19 vạch còn sát mép ảnh."
+    },
+    {
+      "frame": 19,
+      "before_occluded": 1,
+      "after_occluded": 0,
+      "reason": "Vạch nhìn thấy; xe buýt đã rời vùng vạch. Frame 19 vạch còn sát mép ảnh."
+    }
+  ]
+}

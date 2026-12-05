@@ -2,6 +2,12 @@
 
 Triển khai theo `../Lab_Day_20.html`. Bắt đầu với Task 0 và bản nháp guideline v0. `raw/` dùng cho video gốc của nhóm, `cvat_export/` dùng cho từng lần xuất XML/ZIP CVAT. Lưu dữ liệu trong phạm vi lớp.
 
+## Phạm vi chia sẻ
+
+Repo GitHub công khai dùng cho code, hướng dẫn và metadata nguồn/ghi công; không dùng làm nơi lưu video, frame, contact sheet hoặc XML CVAT có metadata chủ task. `sources.csv` chỉ ghi thông tin nguồn công khai và mốc cắt. Các tệp `raw/`, `frames/`, `contact_sheet.jpg` và export CVAT đầy đủ cần ở thư mục Drive nhóm có quyền truy cập phù hợp. Gói `raw/day20_goi_noi_bo_HOLD.zip` chứa frames/contact sheet/XML để trao đổi nội bộ; chỉ tải lên Drive nhóm, không phát hành công khai. Không gửi video nguồn qua email. Ảnh đưa lên slide, form hoặc bảng chung phải che mặt, biển số và GPS.
+
+Repo này đang ở trạng thái **HOLD** theo [`CHECKLIST_NOP_BAI.md`](CHECKLIST_NOP_BAI.md); annotation working và hai team-gold candidate không phải bản phát hành đã được Reviewer chốt. Repo đã từng chứa media trong lịch sử Git trước khi được thêm vào `.gitignore`; xóa file khỏi phiên bản mới không xóa chúng khỏi các commit cũ.
+
 ## Task 0 · Nguồn và frame
 
 1. Đặt video ngang ≥ 720p của 10 nguồn khác nhau vào `raw/` theo tên `v01.mp4` đến `v10.mp4`. Điền nguồn, giấy phép/đồng ý, địa điểm, mốc bắt đầu và điều kiện quay trong `sources.csv`. Với video tự quay, ghi ngày ở `recorded_date` và thiết bị ở `note`. Với nguồn CC, ghi tên kênh ở `note`. Xác minh giấy phép/đồng ý trên nguồn gốc, cả khi script báo đủ trường.

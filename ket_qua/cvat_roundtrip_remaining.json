@@ -1,0 +1,39 @@
+[
+  {
+    "clip": "c02",
+    "source": "cvat_export/working/day20_c02_working.xml",
+    "test_task": 42,
+    "tracks": 4,
+    "issues": []
+  },
+  {
+    "clip": "c04",
+    "source": "cvat_export/working/day20_c04_working.xml",
+    "test_task": 43,
+    "tracks": 1,
+    "issues": []
+  },
+  {
+    "clip": "c05",
+    "source": "cvat_export/working/day20_c05_working.xml",
+    "test_task": 44,
+    "tracks": 2,
+    "issues": []
+  },
+  {
+    "clip": "c07",
+    "source": "cvat_export/working/day20_c07_working.xml",
+    "test_task": 45,
+    "tracks": 4,
+    "issues": []
+  },
+  {
+    "clip": "c09",
+    "source": "cvat_export/working/day20_c09_working.xml",
+    "test_task": 46,
+    "tracks": 12,
+    "issues": [
+      "drivable track 11 frame 12: geometry differs >1px"
+    ]
+  }
+]

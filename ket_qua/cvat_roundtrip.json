@@ -1,0 +1,39 @@
+[
+  {
+    "clip": "c01",
+    "source": "cvat_export/team_gold_candidate/day20_c01_candidate.xml",
+    "test_task": 35,
+    "tracks": 6,
+    "issues": []
+  },
+  {
+    "clip": "c03",
+    "source": "cvat_export/team_gold_candidate/day20_c03_candidate.xml",
+    "test_task": 36,
+    "tracks": 6,
+    "issues": []
+  },
+  {
+    "clip": "c08",
+    "source": "cvat_export/working/day20_c08_working.xml",
+    "test_task": 37,
+    "tracks": 8,
+    "issues": []
+  },
+  {
+    "clip": "c10",
+    "source": "cvat_export/working/day20_c10_working.xml",
+    "test_task": 38,
+    "tracks": 4,
+    "issues": [
+      "drivable track 0 frame 1: geometry differs >1px",
+      "drivable track 0 frame 2: geometry differs >1px",
+      "drivable track 0 frame 3: geometry differs >1px",
+      "drivable track 0 frame 4: geometry differs >1px",
+      "drivable track 0 frame 11: geometry differs >1px",
+      "drivable track 0 frame 12: geometry differs >1px",
+      "drivable track 0 frame 13: geometry differs >1px",
+      "drivable track 0 frame 14: geometry differs >1px"
+    ]
+  }
+]

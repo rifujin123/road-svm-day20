@@ -1,0 +1,818 @@
+{
+  "micro": {
+    "tp": 26,
+    "fp": 33,
+    "fn": 42,
+    "precision": 0.4406779661016949,
+    "recall": 0.38235294117647056,
+    "f1": 0.4094488188976378
+  },
+  "by_class": {
+    "crosswalk": {
+      "tp": 1,
+      "fp": 12,
+      "fn": 12,
+      "precision": 0.07692307692307693,
+      "recall": 0.07692307692307693,
+      "f1": 0.07692307692307693
+    },
+    "drivable": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "lane": {
+      "tp": 3,
+      "fp": 5,
+      "fn": 4,
+      "precision": 0.375,
+      "recall": 0.42857142857142855,
+      "f1": 0.4
+    },
+    "traffic_light": {
+      "tp": 2,
+      "fp": 6,
+      "fn": 6,
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25
+    },
+    "traffic_sign": {
+      "tp": 0,
+      "fp": 10,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "mean_lane_distance_px": 3.8360129071575404,
+  "lane_pairs": 3,
+  "kappa": {
+    "lane.color": {
+      "kappa": null,
+      "n_pairs": 3,
+      "missing": 0
+    },
+    "lane.style": {
+      "kappa": null,
+      "n_pairs": 3,
+      "missing": 0
+    },
+    "traffic_light.color": {
+      "kappa": null,
+      "n_pairs": 2,
+      "missing": 0
+    }
+  },
+  "id_switch_count": 0,
+  "id_switches": [],
+  "disagreements": [
+    {
+      "frame": 0,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 0,
+      "label": "traffic_light",
+      "unmatched_a": [
+        4
+      ],
+      "unmatched_b": [
+        3
+      ]
+    },
+    {
+      "frame": 0,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 1,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 1,
+      "label": "lane",
+      "unmatched_a": [
+        2
+      ],
+      "unmatched_b": [
+        2
+      ]
+    },
+    {
+      "frame": 1,
+      "label": "traffic_light",
+      "unmatched_a": [
+        4
+      ],
+      "unmatched_b": [
+        3
+      ]
+    },
+    {
+      "frame": 1,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 2,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 2,
+      "label": "lane",
+      "unmatched_a": [
+        2
+      ],
+      "unmatched_b": [
+        2
+      ]
+    },
+    {
+      "frame": 2,
+      "label": "traffic_light",
+      "unmatched_a": [
+        3
+      ],
+      "unmatched_b": [
+        4
+      ]
+    },
+    {
+      "frame": 2,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 3,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 3,
+      "label": "lane",
+      "unmatched_a": [
+        2
+      ],
+      "unmatched_b": [
+        2
+      ]
+    },
+    {
+      "frame": 3,
+      "label": "traffic_light",
+      "unmatched_a": [
+        3
+      ],
+      "unmatched_b": [
+        4
+      ]
+    },
+    {
+      "frame": 3,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 4,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 4,
+      "label": "traffic_light",
+      "unmatched_a": [
+        3
+      ],
+      "unmatched_b": [
+        4
+      ]
+    },
+    {
+      "frame": 4,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 5,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 5,
+      "label": "traffic_light",
+      "unmatched_a": [
+        3
+      ],
+      "unmatched_b": [
+        4
+      ]
+    },
+    {
+      "frame": 5,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 6,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 6,
+      "label": "lane",
+      "unmatched_a": [
+        2
+      ],
+      "unmatched_b": [
+        2
+      ]
+    },
+    {
+      "frame": 6,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 7,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 7,
+      "label": "lane",
+      "unmatched_a": [
+        2
+      ],
+      "unmatched_b": []
+    },
+    {
+      "frame": 7,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 8,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 8,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 9,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 9,
+      "label": "traffic_sign",
+      "unmatched_a": [],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 10,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 10,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 11,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 12,
+      "label": "crosswalk",
+      "unmatched_a": [
+        1
+      ],
+      "unmatched_b": [
+        1
+      ]
+    },
+    {
+      "frame": 12,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 13,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 14,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 15,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 16,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 17,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 18,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    },
+    {
+      "frame": 19,
+      "label": "traffic_sign",
+      "unmatched_a": [
+        5
+      ],
+      "unmatched_b": [
+        5
+      ]
+    }
+  ],
+  "files": {
+    "a": "day20_c03_ann1.xml",
+    "b": "day20_c03_ann2.xml"
+  },
+  "a_qc": {
+    "flicker_count": 0,
+    "flicker_confirmed": 0,
+    "transitions_pending": 0,
+    "reversal_transitions": 0,
+    "attribute_transitions": [],
+    "geometry_jump_candidates": [
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 6,
+        "label": "drivable",
+        "jump_px": 14.159824380205508
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 7,
+        "label": "drivable",
+        "jump_px": 14.526088088686098
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 8,
+        "label": "drivable",
+        "jump_px": 14.896058954984381
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 9,
+        "label": "drivable",
+        "jump_px": 15.267240651746405
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 10,
+        "label": "drivable",
+        "jump_px": 15.636727451543662
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 1,
+        "label": "crosswalk",
+        "jump_px": 11.039593937997601
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 2,
+        "label": "crosswalk",
+        "jump_px": 11.395840837462535
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 3,
+        "label": "crosswalk",
+        "jump_px": 37.174978157824974
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 4,
+        "label": "crosswalk",
+        "jump_px": 40.33844768740869
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 5,
+        "label": "crosswalk",
+        "jump_px": 39.53393496889314
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 6,
+        "label": "crosswalk",
+        "jump_px": 35.14052198266935
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 7,
+        "label": "crosswalk",
+        "jump_px": 35.29254060292369
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 8,
+        "label": "crosswalk",
+        "jump_px": 35.18760073053762
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 9,
+        "label": "crosswalk",
+        "jump_px": 34.87001103552191
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 10,
+        "label": "crosswalk",
+        "jump_px": 34.378613588921255
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 11,
+        "label": "crosswalk",
+        "jump_px": 27.67021265873061
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 12,
+        "label": "crosswalk",
+        "jump_px": 45.94203858995798
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 1,
+        "label": "lane",
+        "jump_px": 20.940391591371924
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 2,
+        "label": "lane",
+        "jump_px": 20.940391591371924
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 3,
+        "label": "lane",
+        "jump_px": 30.175965601783123
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 4,
+        "label": "lane",
+        "jump_px": 30.168785192645785
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 5,
+        "label": "lane",
+        "jump_px": 30.175965601783123
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 6,
+        "label": "lane",
+        "jump_px": 64.38167441127949
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 7,
+        "label": "lane",
+        "jump_px": 39.21734310225516
+      }
+    ]
+  },
+  "b_qc": {
+    "flicker_count": 0,
+    "flicker_confirmed": 0,
+    "transitions_pending": 0,
+    "reversal_transitions": 0,
+    "attribute_transitions": [],
+    "geometry_jump_candidates": [
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 1,
+        "label": "drivable",
+        "jump_px": 17.30306021399069
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 2,
+        "label": "drivable",
+        "jump_px": 17.764644450428403
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 3,
+        "label": "drivable",
+        "jump_px": 18.28323979965124
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 4,
+        "label": "drivable",
+        "jump_px": 18.86298480680353
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 0,
+        "frame": 5,
+        "label": "drivable",
+        "jump_px": 19.50518808824513
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 1,
+        "label": "crosswalk",
+        "jump_px": 10.034560867786894
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 4,
+        "label": "crosswalk",
+        "jump_px": 55.554262862055445
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 5,
+        "label": "crosswalk",
+        "jump_px": 62.24300847731534
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 6,
+        "label": "crosswalk",
+        "jump_px": 25.177724125059537
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 7,
+        "label": "crosswalk",
+        "jump_px": 25.32481622243234
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 8,
+        "label": "crosswalk",
+        "jump_px": 25.40848435067847
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 9,
+        "label": "crosswalk",
+        "jump_px": 25.456710686914594
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 10,
+        "label": "crosswalk",
+        "jump_px": 25.483913097590406
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 11,
+        "label": "crosswalk",
+        "jump_px": 26.94084692516705
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 1,
+        "frame": 12,
+        "label": "crosswalk",
+        "jump_px": 26.55374600112968
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 1,
+        "label": "lane",
+        "jump_px": 21.40840956259949
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 2,
+        "label": "lane",
+        "jump_px": 21.408409562599463
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 3,
+        "label": "lane",
+        "jump_px": 21.40840956259939
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 4,
+        "label": "lane",
+        "jump_px": 21.408409562599463
+      },
+      {
+        "code": "QCV-23",
+        "track_id": 2,
+        "frame": 5,
+        "label": "lane",
+        "jump_px": 21.40840956259949
+      }
+    ]
+  },
+  "inputs": {
+    "cvat_export\\v1\\day20_c03_ann1.xml": "92b7eb78ee66cc83da4ac5e0e42f4382f8a269e23eff213317a25d4c6aea52ab",
+    "cvat_export\\v1\\day20_c03_ann2.xml": "fd3facc5bebbb91583baad9d2eced4bfbbb8d55735e63d0eeacd860269f9181d"
+  },
+  "note": "Ảnh chụp hai file v1 trong repo; ann1 v1 có trước ann1 official được dùng làm mốc v0, không suy ra cải thiện v0 → v1 theo thời gian."
+}

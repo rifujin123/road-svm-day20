@@ -1,0 +1,21 @@
+﻿clip_id,frame,track_id,label,file,reviewer,result,note
+c08,0,4,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,0,5,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,0,6,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,5,4,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,5,5,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,5,6,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,10,4,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,10,5,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,10,6,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,15,4,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,15,5,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c08,15,6,traffic_sign,cvat_export\working\day20_c08_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,0,1,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,0,2,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,5,1,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,5,2,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,10,1,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,10,2,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,15,1,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.
+c10,15,2,traffic_sign,cvat_export\working\day20_c10_working.xml,agent_qc,partial_geometry_review,Đã xem crop có box frame này; đúng đối tượng và nhóm biển. Chưa kết luận QC toàn diện hay frame khác.

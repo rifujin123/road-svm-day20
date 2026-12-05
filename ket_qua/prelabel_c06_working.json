@@ -1,0 +1,169 @@
+{
+  "inputs": {
+    "cvat_export\\day20_c06_model.xml": "013b159954699f6395c1b989162e280034e83f5fb46762fdd31c9c4f800c4aa8",
+    "cvat_export\\working\\day20_c06_working.xml": "584b3c1e4117b2ef11f14432079bc36938620f4602a2a1af193ab8c70773335e",
+    "ket_qua\\c06_track_map_working.csv": "d79a341f6bd46c6e265eae0c61072fa33ab68294566678ede968d42dbe733446"
+  },
+  "scope": "Đối chiếu XML model với bản working đã sửa; không chứng minh thao tác sửa bản model. Bảng ghép một–một có chủ đích, do đó số không ghép không đồng nghĩa xóa/bỏ sót thực.",
+  "metrics": {
+    "reviewed_model_tracks": 10,
+    "counts": {
+      "accept": 0,
+      "edit": 4,
+      "delete": 6,
+      "missed": 3
+    },
+    "rates": {
+      "accept": 0.0,
+      "edit": 0.4,
+      "delete": 0.6
+    },
+    "track_ids": {
+      "accept": [],
+      "edit": [
+        {
+          "pre_id": 0,
+          "reviewed_id": 6
+        },
+        {
+          "pre_id": 2,
+          "reviewed_id": 5
+        },
+        {
+          "pre_id": 3,
+          "reviewed_id": 4
+        },
+        {
+          "pre_id": 8,
+          "reviewed_id": 7
+        }
+      ],
+      "delete": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "missed": [
+        0,
+        1,
+        2
+      ]
+    },
+    "missed_locations": [
+      {
+        "track_id": 0,
+        "label": "drivable",
+        "first_frame": 0
+      },
+      {
+        "track_id": 1,
+        "label": "lane",
+        "first_frame": 0
+      },
+      {
+        "track_id": 2,
+        "label": "lane",
+        "first_frame": 0
+      }
+    ]
+  },
+  "match_evidence": [
+    {
+      "model_id": 0,
+      "working_id": 6,
+      "class": "traffic_sign",
+      "overlap_frames": [
+        1,
+        2,
+        3
+      ],
+      "mean_iou": 0.7864761739788583,
+      "max_iou": 0.8973175609756112,
+      "note": "Cùng lớp, so khớp hình học theo frame chung; đã xem crop đại diện."
+    },
+    {
+      "model_id": 2,
+      "working_id": 5,
+      "class": "traffic_light",
+      "overlap_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "mean_iou": 0.5824368378851842,
+      "max_iou": 0.7348772600004323,
+      "note": "Cùng lớp, so khớp hình học theo frame chung; đã xem crop đại diện."
+    },
+    {
+      "model_id": 3,
+      "working_id": 4,
+      "class": "traffic_light",
+      "overlap_frames": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "mean_iou": 0.6301891168231959,
+      "max_iou": 0.8661797202797178,
+      "note": "Cùng lớp, so khớp hình học theo frame chung; đã xem crop đại diện."
+    },
+    {
+      "model_id": 8,
+      "working_id": 7,
+      "class": "traffic_sign",
+      "overlap_frames": [
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "mean_iou": 0.8378105764769478,
+      "max_iou": 0.9261813068009623,
+      "note": "Cùng lớp, so khớp hình học theo frame chung; đã xem crop đại diện."
+    },
+    {
+      "model_id": 16,
+      "working_id": 3,
+      "class": "traffic_light",
+      "overlap_frames": [
+        19
+      ],
+      "mean_iou": 0.5935807692307683,
+      "max_iou": 0.5935807692307683,
+      "note": "Cùng lớp, so khớp hình học theo frame chung; đã xem crop đại diện."
+    }
+  ]
+}

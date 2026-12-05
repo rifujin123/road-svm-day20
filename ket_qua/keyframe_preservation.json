@@ -1,0 +1,32 @@
+[
+  {
+    "clip": "c08",
+    "track_id": 6,
+    "frame": 6,
+    "change": "keyframe 0 -> 1; geometry preserved"
+  },
+  {
+    "clip": "c10",
+    "track_id": 1,
+    "frame": 6,
+    "change": "keyframe 0 -> 1; geometry preserved"
+  },
+  {
+    "clip": "c10",
+    "track_id": 1,
+    "frame": 11,
+    "change": "keyframe 0 -> 1; geometry preserved"
+  },
+  {
+    "clip": "c10",
+    "track_id": 2,
+    "frame": 6,
+    "change": "keyframe 0 -> 1; geometry preserved"
+  },
+  {
+    "clip": "c10",
+    "track_id": 2,
+    "frame": 11,
+    "change": "keyframe 0 -> 1; geometry preserved"
+  }
+]

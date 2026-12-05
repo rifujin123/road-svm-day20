@@ -1,0 +1,21 @@
+{
+  "before_sha256": "a24566bf8bce22227afc8a7a4b631c94c81c7f64546f330c8c00ae755d501437",
+  "after_sha256": "584b3c1e4117b2ef11f14432079bc36938620f4602a2a1af193ab8c70773335e",
+  "track": 2,
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14,
+    16,
+    18
+  ],
+  "change": "keyframe 0 -> 1; geometry preserved"
+}

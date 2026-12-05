@@ -1,0 +1,499 @@
+{
+  "file": "cvat_export\\working\\day20_c06_working.xml",
+  "source_file": "cvat_export/v0/day20_c06_ann2.xml",
+  "source_sha256": "69cc9d5343374467e380189a479e79f962dbf676693b50fe6114e4d3a4fa7d09",
+  "working_sha256_after": "a24566bf8bce22227afc8a7a4b631c94c81c7f64546f330c8c00ae755d501437",
+  "edits": [
+    {
+      "track": "6",
+      "frame": 1,
+      "before": {
+        "xtl": "812.4",
+        "ytl": "148.8",
+        "xbr": "847.4",
+        "ybr": "178.8",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "795",
+        "ytl": "151",
+        "xbr": "827",
+        "ybr": "188",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "6",
+      "frame": 2,
+      "before": {
+        "xtl": "850.8",
+        "ytl": "133.6",
+        "xbr": "891.8",
+        "ybr": "171.6",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "816",
+        "ytl": "147",
+        "xbr": "852",
+        "ybr": "184",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "6",
+      "frame": 3,
+      "before": {
+        "xtl": "889.2",
+        "ytl": "118.4",
+        "xbr": "936.2",
+        "ybr": "164.4",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "857",
+        "ytl": "135",
+        "xbr": "897",
+        "ybr": "176",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "6",
+      "frame": 4,
+      "before": {
+        "xtl": "927.6",
+        "ytl": "103.2",
+        "xbr": "980.6",
+        "ybr": "157.2",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "901",
+        "ytl": "116",
+        "xbr": "947",
+        "ybr": "168",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "6",
+      "frame": 6,
+      "before": {
+        "xtl": "1026.5",
+        "ytl": "59.5",
+        "xbr": "1099.0",
+        "ybr": "131.5",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "1070",
+        "ytl": "48",
+        "xbr": "1148",
+        "ybr": "127",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "6",
+      "frame": 7,
+      "before": {
+        "xtl": "1087",
+        "ytl": "31",
+        "xbr": "1173",
+        "ybr": "113",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "1224",
+        "ytl": "0",
+        "xbr": "1280",
+        "ybr": "92",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "6",
+      "frame": 8,
+      "before": {
+        "xtl": "1184",
+        "ytl": "0",
+        "xbr": "1265",
+        "ybr": "81",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "1184",
+        "ytl": "0",
+        "xbr": "1265",
+        "ybr": "81",
+        "keyframe": "1",
+        "outside": "1"
+      },
+      "reason": "Biển đã rời ảnh, kiểm tra frame 8"
+    },
+    {
+      "track": "7",
+      "frame": 6,
+      "before": {
+        "xtl": "803.4",
+        "ytl": "155.2",
+        "xbr": "831.0",
+        "ybr": "184.4",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "790",
+        "ytl": "159",
+        "xbr": "820",
+        "ybr": "193",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "7",
+      "frame": 7,
+      "before": {
+        "xtl": "831.8",
+        "ytl": "141.4",
+        "xbr": "865.0",
+        "ybr": "175.8",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "806",
+        "ytl": "152",
+        "xbr": "838",
+        "ybr": "188",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "7",
+      "frame": 8,
+      "before": {
+        "xtl": "860.2",
+        "ytl": "127.6",
+        "xbr": "899.0",
+        "ybr": "167.2",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "830",
+        "ytl": "139",
+        "xbr": "870",
+        "ybr": "181",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "7",
+      "frame": 9,
+      "before": {
+        "xtl": "888.6",
+        "ytl": "113.8",
+        "xbr": "933.0",
+        "ybr": "158.6",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "866",
+        "ytl": "123",
+        "xbr": "911",
+        "ybr": "170",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "7",
+      "frame": 11,
+      "before": {
+        "xtl": "974",
+        "ytl": "59",
+        "xbr": "1030",
+        "ybr": "120",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "987",
+        "ytl": "73",
+        "xbr": "1053",
+        "ybr": "141",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "7",
+      "frame": 12,
+      "before": {
+        "xtl": "1038",
+        "ytl": "16",
+        "xbr": "1109",
+        "ybr": "97",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "1075",
+        "ytl": "32",
+        "xbr": "1157",
+        "ybr": "116",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "7",
+      "frame": 13,
+      "before": {
+        "xtl": "1139",
+        "ytl": "0",
+        "xbr": "1217",
+        "ybr": "48",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "1260",
+        "ytl": "0",
+        "xbr": "1280",
+        "ybr": "57",
+        "keyframe": "1",
+        "outside": "0"
+      }
+    },
+    {
+      "track": "3",
+      "frame": 16,
+      "before": {
+        "xtl": "401.25",
+        "ytl": "83.5",
+        "xbr": "412.75",
+        "ybr": "108.75",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "405",
+        "ytl": "83",
+        "xbr": "418",
+        "ybr": "109",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "3",
+      "frame": 17,
+      "before": {
+        "xtl": "381.5",
+        "ytl": "76.0",
+        "xbr": "393.5",
+        "ybr": "101.5",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "391",
+        "ytl": "77",
+        "xbr": "404",
+        "ybr": "103",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "3",
+      "frame": 18,
+      "before": {
+        "xtl": "361.75",
+        "ytl": "68.5",
+        "xbr": "374.25",
+        "ybr": "94.25",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "372",
+        "ytl": "71",
+        "xbr": "384",
+        "ybr": "98",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "4",
+      "frame": 16,
+      "before": {
+        "xtl": "476.0",
+        "ytl": "86.0",
+        "xbr": "488.25",
+        "ybr": "111.75",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "480",
+        "ytl": "86",
+        "xbr": "491",
+        "ybr": "112",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "4",
+      "frame": 17,
+      "before": {
+        "xtl": "461.0",
+        "ytl": "78.0",
+        "xbr": "473.5",
+        "ybr": "105.5",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "469",
+        "ytl": "78",
+        "xbr": "481",
+        "ybr": "105",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "4",
+      "frame": 18,
+      "before": {
+        "xtl": "446.0",
+        "ytl": "70.0",
+        "xbr": "458.75",
+        "ybr": "99.25",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "454",
+        "ytl": "71",
+        "xbr": "466",
+        "ybr": "100",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "5",
+      "frame": 16,
+      "before": {
+        "xtl": "557.75",
+        "ytl": "87.0",
+        "xbr": "569.25",
+        "ybr": "113.0",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "563",
+        "ytl": "87",
+        "xbr": "574",
+        "ybr": "113",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "5",
+      "frame": 17,
+      "before": {
+        "xtl": "547.5",
+        "ytl": "79.0",
+        "xbr": "559.5",
+        "ybr": "107.0",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "555",
+        "ytl": "79",
+        "xbr": "566",
+        "ybr": "107",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "5",
+      "frame": 18,
+      "before": {
+        "xtl": "537.25",
+        "ytl": "71.0",
+        "xbr": "549.75",
+        "ybr": "101.0",
+        "keyframe": "0",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "544",
+        "ytl": "72",
+        "xbr": "555",
+        "ybr": "101",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Box đèn không bám đầu đèn trong frame chuyển động nhanh"
+    },
+    {
+      "track": "6",
+      "frame": 0,
+      "before": {
+        "xtl": "774",
+        "ytl": "164",
+        "xbr": "803",
+        "ybr": "186",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "after": {
+        "xtl": "774",
+        "ytl": "160",
+        "xbr": "804",
+        "ybr": "190",
+        "keyframe": "1",
+        "outside": "0"
+      },
+      "reason": "Bao đầy đủ viền biển, theo contour đỏ và ảnh gốc"
+    }
+  ]
+}

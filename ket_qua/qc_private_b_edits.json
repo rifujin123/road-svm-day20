@@ -1,0 +1,49 @@
+{
+  "file": "cvat_export\\working\\day20_c08_working.xml",
+  "sha256_before": "49f8322674aba477b5b8fceedd79ca2e31b6df3bd7c28caf174d5a91e39bf88a",
+  "sha256_after": "07896b6b3b90a1f94aa9ccbf9821ab7fdbcba1572d6204e6ab683c367b8a8593",
+  "changes": [
+    {
+      "clip": "c08",
+      "track": 6,
+      "frame": 7,
+      "before": "<box frame=\"7\" keyframe=\"0\" outside=\"0\" occluded=\"0\" xtl=\"747.80\" ytl=\"386.60\" xbr=\"773.60\" ybr=\"415.80\" z_order=\"0\">",
+      "after": "<box frame=\"7\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"744\" ytl=\"394\" xbr=\"773\" ybr=\"423\" z_order=\"0\">"
+    },
+    {
+      "clip": "c08",
+      "track": 6,
+      "frame": 8,
+      "before": "<box frame=\"8\" keyframe=\"0\" outside=\"0\" occluded=\"0\" xtl=\"755.20\" ytl=\"380.40\" xbr=\"785.40\" ybr=\"413.20\" z_order=\"0\">",
+      "after": "<box frame=\"8\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"749\" ytl=\"388\" xbr=\"781\" ybr=\"421\" z_order=\"0\">"
+    },
+    {
+      "clip": "c08",
+      "track": 6,
+      "frame": 9,
+      "before": "<box frame=\"9\" keyframe=\"0\" outside=\"0\" occluded=\"0\" xtl=\"762.60\" ytl=\"374.20\" xbr=\"797.20\" ybr=\"410.60\" z_order=\"0\">",
+      "after": "<box frame=\"9\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"757\" ytl=\"382\" xbr=\"795\" ybr=\"420\" z_order=\"0\">"
+    },
+    {
+      "clip": "c08",
+      "track": 6,
+      "frame": 10,
+      "before": "<box frame=\"10\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"770.00\" ytl=\"368.00\" xbr=\"809.00\" ybr=\"408.00\" z_order=\"0\">",
+      "after": "<box frame=\"10\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"768\" ytl=\"374\" xbr=\"809\" ybr=\"415\" z_order=\"0\">"
+    },
+    {
+      "clip": "c08",
+      "track": 6,
+      "frame": 11,
+      "before": "<box frame=\"11\" keyframe=\"0\" outside=\"0\" occluded=\"0\" xtl=\"789.24\" ytl=\"353.48\" xbr=\"838.03\" ybr=\"403.07\" z_order=\"0\">",
+      "after": "<box frame=\"11\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"780\" ytl=\"363\" xbr=\"829\" ybr=\"412\" z_order=\"0\">"
+    },
+    {
+      "clip": "c08",
+      "track": 6,
+      "frame": 12,
+      "before": "<box frame=\"12\" keyframe=\"0\" outside=\"0\" occluded=\"0\" xtl=\"808.49\" ytl=\"338.96\" xbr=\"867.07\" ybr=\"398.13\" z_order=\"0\">",
+      "after": "<box frame=\"12\" keyframe=\"1\" outside=\"0\" occluded=\"0\" xtl=\"799\" ytl=\"348\" xbr=\"856\" ybr=\"405\" z_order=\"0\">"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "checked_utc": "2026-12-05T02:44:21.349794+00:00",
+  "method": "YouTube video page metadataRowRenderer License",
+  "results": [
+    {
+      "clip": "c01",
+      "url": "https://www.youtube.com/watch?v=ESAeLT-WZdY",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "🇻🇳 Hanoi 4K - Night Drive - Vietnam Driving Tour",
+      "page_sha256": "5c6871762d998698d9fb33d64a4a04a6c7f4c37f7a8e64676cdde3be645a0c64"
+    },
+    {
+      "clip": "c02",
+      "url": "https://www.youtube.com/watch?v=4CFpQ8JSOAk",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "🌧️ Sài Gòn Trời Âm U | Lái Xe Từ Tân Sơn Nhất Đến Nút Giao An Phú",
+      "page_sha256": "c11bb8b59c369d855eaa23b6bee77d50b6b7719afcb1397bbcebd8f29b9e58fb"
+    },
+    {
+      "clip": "c03",
+      "url": "https://www.youtube.com/watch?v=mLbwXWPyGmc",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Lái xe vào trung tâm Nha Trang từ cao tốc Cam Lâm | Âm thanh đường phố thực tế",
+      "page_sha256": "0bf4b9b7ff6599086d69995115cd700c4c169fa4d07672a680a777529ed65d99"
+    },
+    {
+      "clip": "c04",
+      "url": "https://www.youtube.com/watch?v=pP9QIuhGAUo",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Khám Phá Hà Nội Trên Đường Đi – Góc Quay GoPro Đầy Trải Nghiệm - Driving in Hanoi Bin Go",
+      "page_sha256": "1505dcf22724ebd321591af8f8dbb2554b7134d506c09ae57ec0ea8ddfda3884"
+    },
+    {
+      "clip": "c05",
+      "url": "https://www.youtube.com/watch?v=B53Y3b-LQv8",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "POV - Lái xe Vision qua phố Sài Gòn về đêm | Thực tế thành phố",
+      "page_sha256": "89bc55285f0b7f31e66d81cf03fed726520816ce0639429d536c0da162cc272b"
+    },
+    {
+      "clip": "c06",
+      "url": "https://www.youtube.com/watch?v=4qXae780SVY",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Driving from Da Nang to the South",
+      "page_sha256": "42ce8e7d8184bc4c36a69789a7ab2202c237f0496ba808fbb7997e3311db100f"
+    },
+    {
+      "clip": "c07",
+      "url": "https://www.youtube.com/watch?v=6JuxWcAf-wM",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Driving Hanoi 4K - Sunny Winter Drive - Vietnam",
+      "page_sha256": "e6012bd81e5e4a666f7fffd4169eaf5ba7d55158df3092a3ab199eace98b474f"
+    },
+    {
+      "clip": "c08",
+      "url": "https://www.youtube.com/watch?v=JF0PJKnback",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Trải Nghiệm Đường Phố Hà Nội | Vượt Cầu Thanh Trì Bằng GoPro 5K - Bin Go",
+      "page_sha256": "bfbd43f456e592e329db6c0bd0e4d49ef7b24301a6ae0132232962514df4bde5"
+    },
+    {
+      "clip": "c09",
+      "url": "https://www.youtube.com/watch?v=wax9Ue_QO2w",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Đoạn này đẹp nhưng dễ lạc: Cao tốc Hải Phòng-Hà Nội qua cầu Thanh Trì vào đường Vành đai 3 trên cao",
+      "page_sha256": "df945752e03cf1ad5d4d39c89be5d78e58156020609d6780c983459e31d1bee2"
+    },
+    {
+      "clip": "c10",
+      "url": "https://www.youtube.com/watch?v=0YeC6844WKY",
+      "status": 200,
+      "license": "Giấy phép Creative Commons - Ghi công (cho phép tái sử dụng)",
+      "title": "Hà Nội Đẹp Đến Lạ Kỳ Trên Cung Đường Vành Đai 3",
+      "page_sha256": "b5c245dcda0420eaa6c8ece495899c71eaed2523b13e7661ae8e7620a69d5597"
+    }
+  ]
+}
